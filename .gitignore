@@ -1,0 +1,24 @@
+# Build outputs and installers belong in releases.
+*.apk
+*.aab
+**/build/
+.gradle/
+node_modules/
+
+# Local configuration, signing keys and user data.
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.har
+*.ics
+snapshot*.json
+cookies*.json
+cookies*.txt
+PlanPJATK/
+
+.DS_Store
+Thumbs.db
