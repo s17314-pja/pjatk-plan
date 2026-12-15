@@ -12,34 +12,7 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 | :--- | :--- |
 | **[Pobierz APK][download-android]** | **[Pobierz PJATK.js][download-iphone]** |
 | 0.13.4 beta · Android 8 lub nowszy | 3.19.10 · wymaga Scriptable |
-| [Instalacja i aktualizacja](#android) | [Instalacja i aktualizacja](#iphone) |
-
-## Instalacja
-
-### Android
-
-1. Pobierz [APK][download-android] i otwórz go na telefonie.
-2. Jeśli pojawi się pytanie o zgodę, zezwól na instalowanie z używanego źródła, np. przeglądarki lub aplikacji Pliki. Wróć do instalatora i stuknij **Zainstaluj**.
-3. Otwórz **PJATK** i zaloguj się danymi do portalu planu uczelni. Jeśli chcesz tylko obejrzeć aplikację, stuknij **Zobacz wersję demo**.
-
-**Aktualizacja.** Pobierz nowszy APK i otwórz go, gdy obecna wersja jest nadal zainstalowana. Wybierz **Aktualizuj**, aby zachować zapisany plan i ustawienia. Jeśli instalator zgłosi konflikt, zachowaj obecną aplikację, żeby nie stracić danych.
-
-### iPhone
-
-1. Zainstaluj i otwórz **Scriptable** z App Store.
-2. Pobierz [PJATK.js][download-iphone]. W aplikacji **Pliki** przenieś go do folderu **iCloud Drive → Scriptable**. Jeśli folderu nie widać, sprawdź, czy masz włączony iCloud Drive i dostęp Scriptable do iCloud.
-3. Uruchom **PJATK** w Scriptable i zaloguj się danymi do portalu planu uczelni. Możesz też wybrać **Zobacz wersję demo** bez logowania.
-
-**Aktualizacja.** Przenieś nowy `PJATK.js` do tego samego folderu i wybierz **Zastąp**. Zachowaj dokładną nazwę pliku, żeby skrót nadal otwierał plan.
-
-<details>
-<summary>Dodaj ikonę PJATK do ekranu początkowego</summary>
-
-1. W aplikacji **Skróty** stuknij **+**. Dodaj czynność **Adres URL** i wpisz `scriptable:///run/PJATK`.
-2. Dodaj czynność **Otwórz adresy URL**. Nazwij skrót **PJATK**.
-3. W menu skrótu wybierz **Dodaj do ekranu początkowego**. Jeśli chcesz użyć [ikony PJATK](assets/readme/pjatk-inline.png), zapisz ją w Plikach i wybierz ją po stuknięciu ikony podglądu. Stuknij **Dodaj**.
-
-</details>
+| [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
 
 ## Dlaczego to powstało
 
@@ -87,7 +60,7 @@ Tak, po pierwszym udanym pobraniu zobaczysz ostatnio zapisany plan. Żeby pobra�
 <details>
 <summary>Gdzie znajdę aktualizację?</summary>
 
-Wróć do [sekcji Pobieranie](#pobieranie), porównaj numer wersji i pobierz plik dla swojego telefonu. Zainstaluj go zgodnie z instrukcją aktualizacji dla [Androida](#android) lub [iPhone’a](#iphone).
+Wróć do [sekcji Pobieranie](#pobieranie), porównaj numer wersji i pobierz plik dla swojego telefonu. Zainstaluj go zgodnie z instrukcją aktualizacji dla [Androida](android/README.md#aktualizacja) lub [iPhone’a](scriptable/README.md#aktualizacja).
 
 </details>
 
