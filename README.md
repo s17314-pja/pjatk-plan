@@ -19,14 +19,14 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 ### Android
 
 1. Pobierz [APK][download-android] i otwórz go na telefonie.
-2. Jeśli pojawi się pytanie o zgodę, zezwól na instalowanie z używanego źródła, np. przeglądarki lub aplikacji Pliki. Wróć do instalatora i stuknij **Zainstaluj**. [Pomoc Androida][android-help].
+2. Jeśli pojawi się pytanie o zgodę, zezwól na instalowanie z używanego źródła, np. przeglądarki lub aplikacji Pliki. Wróć do instalatora i stuknij **Zainstaluj**.
 3. Otwórz **PJATK** i zaloguj się danymi do portalu planu uczelni. Jeśli chcesz tylko obejrzeć aplikację, stuknij **Zobacz wersję demo**.
 
 **Aktualizacja.** Pobierz nowszy APK i otwórz go, gdy obecna wersja jest nadal zainstalowana. Wybierz **Aktualizuj**, aby zachować zapisany plan i ustawienia. Jeśli instalator zgłosi konflikt, zachowaj obecną aplikację, żeby nie stracić danych.
 
 ### iPhone
 
-1. Zainstaluj i otwórz [Scriptable z App Store][scriptable-app].
+1. Zainstaluj i otwórz **Scriptable** z App Store.
 2. Pobierz [PJATK.js][download-iphone]. W aplikacji **Pliki** przenieś go do folderu **iCloud Drive → Scriptable**. Jeśli folderu nie widać, sprawdź, czy masz włączony iCloud Drive i dostęp Scriptable do iCloud.
 3. Uruchom **PJATK** w Scriptable i zaloguj się danymi do portalu planu uczelni. Możesz też wybrać **Zobacz wersję demo** bez logowania.
 
@@ -39,15 +39,18 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 2. Dodaj czynność **Otwórz adresy URL**. Nazwij skrót **PJATK**.
 3. W menu skrótu wybierz **Dodaj do ekranu początkowego**. Jeśli chcesz użyć [ikony PJATK](assets/readme/pjatk-inline.png), zapisz ją w Plikach i wybierz ją po stuknięciu ikony podglądu. Stuknij **Dodaj**.
 
-[Instrukcja Apple][apple-shortcuts] · [Adresy URL Scriptable][scriptable-url]
-
 </details>
 
 ## Dlaczego to powstało
 
 Chciałem szybko sprawdzić plan na telefonie, więc zrobiłem własny. Możesz zajrzeć do planu dnia lub całego tygodnia, sprawdzić salę, zobaczyć, ile zostało do przerwy, i zmienić wygląd.
 
-Prowadzę ten darmowy projekt studencki bez publikacji w sklepach. Na Androidzie udostępniam plik APK do bezpośredniej instalacji. Na iPhonie PJATK działa jako skrypt w Scriptable, które pobierzesz z App Store.
+## Dlaczego aplikacji nie ma w oficjalnych sklepach?
+
+To darmowy, nieoficjalny projekt studencki. Na razie udostępniam go przez GitHuba, żeby ograniczyć koszty i czas poświęcony na publikowanie wydań w sklepach.
+
+1. **Android.** APK można zainstalować bezpośrednio z pobranego pliku. Aktualizacje udostępniam w ten sam sposób.
+2. **iPhone.** PJATK działa w Scriptable, które jest dostępne w App Store. Osobna pozycja PJATK w App Store wymagałaby przygotowania i utrzymywania samodzielnej aplikacji.
 
 ## Twoje dane
 
@@ -70,7 +73,7 @@ Na ekranie powitalnym wybierz **Zobacz wersję demo**. Zobaczysz przykładowy pl
 <details>
 <summary>Jak zalogować się po raz pierwszy?</summary>
 
-Otwórz PJATK i wpisz dane do portalu planu w formularzu powitalnym. Jeśli logowanie się nie udaje, sprawdź te same dane na [stronie planu PJATK][portal].
+Otwórz PJATK i wpisz dane do portalu planu w formularzu powitalnym. Jeśli logowanie się nie udaje, sprawdź te same dane na stronie planu zajęć PJATK.
 
 </details>
 
@@ -105,8 +108,3 @@ Autor **SB · s17314**
 
 [download-android]: https://github.com/s17314-pja/pjatk-android/releases/download/v0.13.4-beta/pjatk-android-0.13.4-beta.apk
 [download-iphone]: https://github.com/s17314-pja/scriptable-scripts/releases/download/pjatk-v3.19.10/PJATK.js
-[android-help]: https://support.google.com/pixelphone/answer/7391672?hl=pl
-[scriptable-app]: https://apps.apple.com/pl/app/scriptable/id1405459188
-[apple-shortcuts]: https://support.apple.com/pl-pl/guide/shortcuts/apd735880972/ios
-[scriptable-url]: https://scriptable.app/docs/reference/urlscheme/
-[portal]: https://planzajec.pjwstk.edu.pl/logowanie.aspx
