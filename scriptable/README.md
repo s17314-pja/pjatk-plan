@@ -1,7 +1,3 @@
 # Scriptable — iPhone
 
-Miejsce na czytelne źródła skryptu PJATK do aplikacji Scriptable.
-
-Obecnie jest tu tylko szablon. Kod i pliki JS/TXT zostaną dodane później.
-
-[Wróć do instrukcji instalacji](../README.md#iphone).
+Skrypt wymaga aplikacji Scriptable. Pobieranie `PJATK.js`, pierwszą instalację, aktualizację i dodanie ikony do ekranu początkowego opisuje [instrukcja dla iPhone’a](../README.md#iphone).
