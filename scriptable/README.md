@@ -4,26 +4,23 @@ Plan działa w aplikacji **Scriptable**.
 
 ## Instalacja
 
-Zainstaluj **Scriptable** z App Store i otwórz aplikację po raz pierwszy.
+1. Zainstaluj **Scriptable** z App Store i otwórz aplikację po raz pierwszy.
+2. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz PJATK.scriptable**. Na stronie pliku w GitHubie stuknij **Download raw file** (ikonę pobierania).
+3. W aplikacji **Pliki** znajdź pobrany `PJATK.scriptable`. Przytrzymaj plik, stuknij **Udostępnij**, wybierz **Scriptable** i potwierdź import. Jeśli Scriptable nie widać w menu udostępniania, sprawdź listę aplikacji pod **Więcej**.
+4. W Scriptable stuknij **PJATK** na liście skryptów. Zaloguj się danymi do portalu planu uczelni lub wybierz **Zobacz wersję demo**.
 
-### Bez iCloud Drive
-
-1. Otwórz [treść `PJATK.js` na GitHubie][script-source]. Nad kodem stuknij ikonę dwóch kartek (**Copy raw content**). Jeśli jej nie widzisz, stuknij **Raw**, a następnie zaznacz i skopiuj całą treść.
-2. W Scriptable stuknij **+** i wklej skopiowany kod do pustego edytora. Jeśli iPhone poprosi o zgodę na wklejenie z przeglądarki, zezwól.
-3. Stuknij nazwę skryptu u góry i wpisz **PJATK**. Zamknij edytor, a następnie stuknij **PJATK** na liście skryptów.
-
-### Z iCloud Drive
-
-1. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz PJATK.js**.
-2. W aplikacji **Pliki** przenieś pobrany plik do folderu **iCloud Drive → Scriptable**. Jeśli folderu nie widać, sprawdź, czy masz włączony iCloud Drive i dostęp Scriptable do iCloud.
-3. Otwórz Scriptable i stuknij **PJATK** na liście skryptów.
-
-Po uruchomieniu zaloguj się danymi do portalu planu uczelni lub wybierz **Zobacz wersję demo**.
+Jeśli import pliku się nie uda, skorzystaj z [opcji awaryjnej](#awaryjne-wklejenie-kodu).
 
 ## Aktualizacja
 
-1. **Bez iCloud Drive** — skopiuj [treść nowej wersji][script-source]. W Scriptable otwórz edytor istniejącego skryptu **PJATK**, zaznacz cały stary kod i wklej nowy. Zachowaj nazwę **PJATK**.
-2. **Z iCloud Drive** — pobierz nowy `PJATK.js` ze [strony pobierania](../README.md#pobieranie). Przenieś go do tego samego folderu i wybierz **Zastąp**. Zachowaj dokładną nazwę `PJATK.js`, żeby skrót nadal otwierał plan.
+Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie) i ponownie wybierz **Udostępnij → Scriptable**. Jeśli Scriptable zapyta o zastąpienie istniejącego skryptu **PJATK**, wybierz zastąpienie. Gdy import nie daje takiej możliwości, zaktualizuj istniejący skrypt przez [wklejenie kodu](#awaryjne-wklejenie-kodu). Dzięki zachowaniu nazwy **PJATK** skrót nadal otworzy plan.
+
+## Awaryjne wklejenie kodu
+
+1. Otwórz [treść `PJATK.js` na GitHubie][script-source] i stuknij ikonę dwóch kartek (**Copy raw content**). Jeśli jej nie widzisz, stuknij **Raw**, zaznacz całą treść i ją skopiuj.
+2. **Przy pierwszej instalacji** w Scriptable stuknij **+**, wklej kod i nazwij skrypt **PJATK**.
+3. **Przy aktualizacji** otwórz edytor istniejącego skryptu **PJATK**, zaznacz cały stary kod i wklej nowy. Zachowaj nazwę **PJATK**.
+4. Zamknij edytor i uruchom **PJATK** z listy skryptów.
 
 ## Skrót na ekranie początkowym
 
