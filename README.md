@@ -96,7 +96,7 @@ Wersja na Androida jest napisana w Kotlinie, a jej interfejs korzysta z Jetpack 
 
 ## Uwagi i zgłoszenia
 
-Masz pomysł lub widzisz błąd? [Wyślij zgłoszenie bez logowania](https://tally.so/r/NqV69N). E-mail jest opcjonalny. Podaj go, jeśli chcesz dostać odpowiedź.
+Masz pomysł lub widzisz błąd? [Wyślij zgłoszenie](https://tally.so/r/NqV69N). E-mail jest opcjonalny. Podaj go, jeśli chcesz dostać odpowiedź.
 
 Autor **SB · s17314**
 
