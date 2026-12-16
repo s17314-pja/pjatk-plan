@@ -100,5 +100,5 @@ Masz pomysł lub widzisz błąd? [Wyślij zgłoszenie](https://tally.so/r/NqV69N
 
 Autor **SB · s17314**
 
-[download-android]: https://github.com/s17314-pja/pjatk-android/releases/download/v1.0.0-rc.3/pjatk-android-1.0.0-rc.3.apk
+[download-android]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.3/pjatk-android-1.0.0-rc.3.apk
 [download-iphone]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.3/PJATK.scriptable
