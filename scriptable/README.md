@@ -4,7 +4,7 @@ Plan działa w aplikacji **Scriptable**.
 
 ## Dodanie do Scriptable
 
-1. Zainstaluj **Scriptable** z App Store i otwórz aplikację.
+1. Zainstaluj [Scriptable][scriptable-app] z App Store i otwórz aplikację.
 2. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz PJATK.scriptable**. Jeśli przeglądarka poprosi o potwierdzenie, stuknij **Pobierz**.
 3. Otwórz pobrany plik jedną z dwóch ścieżek.
 
@@ -32,7 +32,7 @@ Po otwarciu planu zobaczysz u góry przyciski **X** i **Udostępnij**. Ten pasek
 
 ### Dodanie skrótu na ekranie głównym
 
-Po instalacji możesz opcjonalnie dodać ikonę PJATK obok innych aplikacji.
+Po instalacji możesz dodać skrót do PJATK obok innych aplikacji. Jeśli aplikacji Skróty nie ma na iPhonie, [pobierz ją z App Store][shortcuts-app].
 
 1. W aplikacji **Skróty** stuknij **+**, wyszukaj i dodaj czynność **URL**.
 2. Wklej poniższy adres. Po `scriptable:` są dokładnie **trzy ukośniki**.
@@ -46,15 +46,15 @@ Po instalacji możesz opcjonalnie dodać ikonę PJATK obok innych aplikacji.
    <img src="../assets/readme/iphone/skroty-wybierz-url.jpg" width="260" alt="Wyszukiwanie czynności w aplikacji Skróty. Zaznaczono wynik URL.">
    <img src="../assets/readme/iphone/skroty-otworz-adres.jpg" width="260" alt="Edytor Skrótów z adresem scriptable:///run/PJATK oraz podłączoną czynnością Otwórz URL.">
 
-4. Stuknij strzałkę przy nazwie skrótu u góry i wybierz **Do ekranu głównego**.
+4. Stuknij strzałkę przy nazwie skrótu u góry. Wybierz **Zmień nazwę** i wpisz **PJATK Plan**. Następnie ponownie stuknij strzałkę i wybierz **Do ekranu głównego**.
 
-   <img src="../assets/readme/iphone/skroty-do-ekranu-glownego.jpg" width="260" alt="Menu pod nazwą skrótu. Zaznaczono Do ekranu głównego.">
+   <img src="../assets/readme/iphone/skroty-do-ekranu-glownego.jpg" width="260" alt="Menu pod nazwą skrótu z opcją Zmień nazwę u góry i zaznaczoną opcją Do ekranu głównego na dole.">
 
-   **Opcjonalnie.** Jeśli chcesz ustawić ikonę PJATK, wybierz [Pobierz ikonę PJATK (PNG)][shortcut-icon]. W podglądzie skrótu stuknij **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`. Jeśli wybierasz domyślną ikonę, przejdź do kroku 5.
+   **Opcjonalnie — własna ikona.** Jeśli chcesz użyć logo PJATK, [pobierz ikonę PJATK (PNG)][shortcut-icon]. W podglądzie skrótu stuknij **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`. Jeśli wybierasz domyślną ikonę, przejdź do kroku 5.
 
    <img src="../assets/readme/iphone/skroty-wybierz-ikone.jpg" width="260" alt="Podgląd ikony ekranu głównego w trybie Obrazek. Zaznaczono Wybierz plik.">
 
-5. Wpisz nazwę **PJATK Plan** i stuknij **Dodaj**. Na ekranie głównym stuknij nową ikonę, żeby otworzyć plan.
+5. W podglądzie stuknij **Dodaj**. Na ekranie głównym stuknij nową ikonę, żeby otworzyć plan.
 
    <img src="../assets/readme/iphone/gotowa-ikona.jpg" width="260" alt="Ekran główny iPhone’a z zaznaczoną ikoną czerwonego kalendarza podpisaną PJATK Plan.">
 
@@ -71,5 +71,7 @@ Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie
 3. **Przy aktualizacji** otwórz edytor istniejącego skryptu **PJATK**, zaznacz cały stary kod i wklej nowy. Zachowaj nazwę **PJATK**.
 4. Zamknij edytor i uruchom **PJATK** z listy skryptów.
 
+[scriptable-app]: https://apps.apple.com/pl/app/scriptable/id1405459188
+[shortcuts-app]: https://apps.apple.com/pl/app/shortcuts/id915249334
 [script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/pjatk-v1.0.0-rc.2/pjatk/PJATK.js
 [shortcut-icon]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK-icon.png
