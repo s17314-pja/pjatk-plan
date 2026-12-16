@@ -13,9 +13,6 @@ Widoki demo w wersji na iPhone’a.
   <a href="assets/readme/demo/plan-tygodnia.jpg"><img src="assets/readme/demo/plan-tygodnia.jpg" width="156" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a>
 </p>
 
-<details>
-<summary>Więcej zrzutów</summary>
-
 <p>
   <a href="assets/readme/demo/plan-dnia-sakura.jpg"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="156" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a>
   <a href="assets/readme/demo/plan-dnia-zielony.jpg"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="156" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a>
@@ -25,8 +22,6 @@ Widoki demo w wersji na iPhone’a.
   <a href="assets/readme/demo/kalendarz-miesieczny.jpg"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="156" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a>
   <a href="assets/readme/demo/ustawienia-wygladu.jpg"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="156" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a>
 </p>
-
-</details>
 
 ## Pobieranie
 
