@@ -93,9 +93,9 @@ Wersja na Androida jest napisana w Kotlinie, a jej interfejs korzysta z Jetpack 
 
 ## Uwagi i zgłoszenia
 
-Masz pomysł lub widzisz błąd? [Dodaj zgłoszenie na GitHubie](https://github.com/s17314-pja/pjatk-plan/issues/new). W prywatnym podglądzie potrzebujesz konta z dostępem do repozytorium. Przy błędzie podaj platformę, wersję aplikacji i kroki, po których wystąpił. Przy pomyśle opisz, co warto zmienić i komu to pomoże.
+Masz pomysł lub widzisz błąd? [Wyślij zgłoszenie bez logowania](https://tally.so/r/NqV69N). E-mail jest opcjonalny. Podaj go, jeśli chcesz dostać odpowiedź.
 
-Jeśli podejrzewasz lukę bezpieczeństwa, poproś w zgłoszeniu o prywatny kontakt. Szczegóły luki przekaż prywatnie. W zgłoszeniach pomiń hasła, pliki sesji i dane z prywatnego planu.
+Jeśli podejrzewasz lukę bezpieczeństwa, poproś w formularzu o prywatny kontakt i zostaw e-mail. Szczegóły luki przekaż prywatnie. W zgłoszeniach pomiń hasła, pliki sesji i dane z prywatnego planu.
 
 Autor **SB · s17314**
 
