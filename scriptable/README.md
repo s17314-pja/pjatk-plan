@@ -66,12 +66,12 @@ Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie
 
 ## Awaryjne wklejenie kodu
 
-1. Otwórz [treść `PJATK.js` na GitHubie][script-source] i stuknij ikonę dwóch kartek (**Copy raw content**). Jeśli jej nie widzisz, stuknij **Raw**, zaznacz całą treść i ją skopiuj.
+1. Pobierz [plik `PJATK.js`][script-source] i otwórz go w aplikacji Pliki. Zaznacz całą treść i skopiuj ją.
 2. **Przy pierwszej instalacji** w Scriptable stuknij **+**, wklej kod i nazwij skrypt **PJATK**.
 3. **Przy aktualizacji** otwórz edytor istniejącego skryptu **PJATK**, zaznacz cały stary kod i wklej nowy. Zachowaj nazwę **PJATK**.
 4. Zamknij edytor i uruchom skrypt **PJATK** z listy.
 
 [scriptable-app]: https://apps.apple.com/pl/app/scriptable/id1405459188
 [shortcuts-app]: https://apps.apple.com/pl/app/shortcuts/id915249334
-[script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/a1647c39a38836da6770c83f4c684a2cfa1c247f/pjatk/PJATK.js
-[shortcut-icon]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.3/PJATK-icon.png
+[script-source]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.4/PJATK.js
+[shortcut-icon]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.4/PJATK-icon.png
