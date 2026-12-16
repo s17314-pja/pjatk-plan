@@ -1,4 +1,4 @@
-# PJATK na Androidzie
+# PJATK Plan na Androidzie
 
 Potrzebujesz telefonu z Androidem 8 lub nowszym.
 

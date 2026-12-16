@@ -1,4 +1,4 @@
-# <img src="assets/readme/pjatk-inline.png" width="36" height="36" alt=""> PJATK - Twój plan zajęć
+# <img src="assets/readme/pjatk-inline.png" width="36" height="36" alt=""> PJATK Plan - Twój plan zajęć
 
 Jakie masz dzisiaj zajęcia w planie, o której i w jakiej sali. A ile jeszcze zostało do przerwy policzymy za Ciebie.
 
@@ -42,7 +42,7 @@ Wersja **1.0.0-rc.3**. Wymaga aplikacji Scriptable.
 To darmowy, nieoficjalny projekt studencki. Publikowanie w Google Play wiąże się z opłatą za konto deweloperskie. Publikowanie w App Store wymaga płatnego programu Apple dla twórców aplikacji, z opłatą co roku. Dlatego udostępniam pliki za darmo, przez GitHuba.
 
 1. **Android.** Aplikację i jej aktualizacje możesz zainstalować z pobranego pliku.
-2. **iPhone.** PJATK działa w Scriptable, które jest dostępne w App Store. Osobna pozycja PJATK w App Store wymagałaby przygotowania i utrzymywania samodzielnej aplikacji.
+2. **iPhone.** PJATK Plan działa w Scriptable, które jest dostępne w App Store. Osobna pozycja PJATK Plan w App Store wymagałaby przygotowania i utrzymywania samodzielnej aplikacji.
 
 ## Bezpieczeństwo, Twoje dane
 

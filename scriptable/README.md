@@ -1,4 +1,4 @@
-# PJATK na iPhonie
+# PJATK Plan na iPhonie
 
 Plan działa w aplikacji **Scriptable**.
 
@@ -14,25 +14,25 @@ Plan działa w aplikacji **Scriptable**.
    Jeśli **Scriptable** nie ma w rzędzie aplikacji, przewiń go i sprawdź opcję **Więcej**.
 
    <img src="../assets/readme/iphone/pliki-udostepnij.jpg" width="260" alt="Menu pliku w aplikacji Pliki. Zaznaczono Udostępnij w górnym rzędzie.">
-   <img src="../assets/readme/iphone/przegladarka-scriptable.jpg" width="260" alt="Menu udostępniania pobranego pliku PJATK. Zaznaczono Scriptable w rzędzie aplikacji.">
+   <img src="../assets/readme/iphone/przegladarka-scriptable.jpg" width="260" alt="Menu udostępniania pobranego pliku PJATK.scriptable. Zaznaczono Scriptable w rzędzie aplikacji.">
 
 4. Stuknij **Add to My Scripts**. Jeśli po imporcie otworzy się edytor, zamknij go przyciskiem **×**, żeby wrócić do listy skryptów.
 
    <img src="../assets/readme/iphone/scriptable-dodaj-skrypt.jpg" width="260" alt="Podgląd importu skryptu PJATK. Na dole zaznaczono przycisk Add to My Scripts.">
 
-5. Na liście skryptów w **Scriptable** stuknij **PJATK**. Na ekranie powitalnym możesz zalogować się danymi do portalu planu uczelni albo wybrać **Zobacz wersję demo**.
+5. Aby otworzyć **PJATK Plan**, stuknij skrypt **PJATK** na liście w **Scriptable**. Na ekranie powitalnym możesz zalogować się danymi do portalu planu uczelni albo wybrać **Zobacz wersję demo**.
 
 Jeśli import pliku się nie uda, skorzystaj z [opcji awaryjnej](#awaryjne-wklejenie-kodu).
 
 **Pasek Scriptable nad planem**
 
-Po otwarciu planu zobaczysz u góry przyciski **X** i **Udostępnij**. Ten pasek wyświetla Scriptable, więc PJATK nie może zmienić ani ukryć tych przycisków.
+Po otwarciu planu zobaczysz u góry przyciski **X** i **Udostępnij**. Ten pasek wyświetla Scriptable, więc PJATK Plan nie może zmienić ani ukryć tych przycisków.
 
-<img src="../assets/readme/iphone/scriptable-pasek.jpg" width="260" alt="Plan PJATK w trybie demo. Niebieska ramka obejmuje pasek Scriptable z X po lewej i ikoną Udostępnij po prawej.">
+<img src="../assets/readme/iphone/scriptable-pasek.jpg" width="260" alt="PJATK Plan w trybie demo. Niebieska ramka obejmuje pasek Scriptable z X po lewej i ikoną Udostępnij po prawej.">
 
 ### Dodanie skrótu na ekranie głównym
 
-Po instalacji możesz dodać skrót do PJATK obok innych aplikacji. Jeśli aplikacji Skróty nie ma na iPhonie, [pobierz ją z App Store][shortcuts-app].
+Po instalacji możesz dodać skrót do PJATK Plan obok innych aplikacji. Jeśli aplikacji Skróty nie ma na iPhonie, [pobierz ją z App Store][shortcuts-app].
 
 1. W aplikacji **Skróty** stuknij **+**, wyszukaj i dodaj czynność **URL**.
 2. Wklej poniższy adres. Po `scriptable:` są dokładnie **trzy ukośniki**.
@@ -50,7 +50,7 @@ Po instalacji możesz dodać skrót do PJATK obok innych aplikacji. Jeśli aplik
 
    <img src="../assets/readme/iphone/skroty-do-ekranu-glownego.jpg" width="260" alt="Menu pod nazwą skrótu z opcją Zmień nazwę u góry i zaznaczoną opcją Do ekranu głównego na dole.">
 
-   **Opcjonalnie — własna ikona.** Jeśli chcesz użyć logo PJATK, [pobierz ikonę PJATK (PNG)][shortcut-icon]. W podglądzie skrótu stuknij **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`. Jeśli wybierasz domyślną ikonę, przejdź do kroku 5.
+   **Opcjonalnie — własna ikona.** Jeśli chcesz użyć logo PJATK Plan, [pobierz ikonę PJATK Plan (PNG)][shortcut-icon]. W podglądzie skrótu stuknij **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`. Jeśli wybierasz domyślną ikonę, przejdź do kroku 5.
 
    <img src="../assets/readme/iphone/skroty-wybierz-ikone.jpg" width="260" alt="Podgląd ikony ekranu głównego w trybie Obrazek. Zaznaczono Wybierz plik.">
 
@@ -69,7 +69,7 @@ Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie
 1. Otwórz [treść `PJATK.js` na GitHubie][script-source] i stuknij ikonę dwóch kartek (**Copy raw content**). Jeśli jej nie widzisz, stuknij **Raw**, zaznacz całą treść i ją skopiuj.
 2. **Przy pierwszej instalacji** w Scriptable stuknij **+**, wklej kod i nazwij skrypt **PJATK**.
 3. **Przy aktualizacji** otwórz edytor istniejącego skryptu **PJATK**, zaznacz cały stary kod i wklej nowy. Zachowaj nazwę **PJATK**.
-4. Zamknij edytor i uruchom **PJATK** z listy skryptów.
+4. Zamknij edytor i uruchom skrypt **PJATK** z listy.
 
 [scriptable-app]: https://apps.apple.com/pl/app/scriptable/id1405459188
 [shortcuts-app]: https://apps.apple.com/pl/app/shortcuts/id915249334
