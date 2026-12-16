@@ -6,28 +6,76 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
 ## Podgląd aplikacji
 
-Widoki demo w wersji na iPhone’a. Na wąskim ekranie przesuń galerię w bok.
+Stuknij miniaturę, aby powiększyć zrzut. Na wąskim ekranie pasek miniatur możesz przesunąć w bok.
 
+<a id="miniatury-demo"></a>
 <table role="presentation">
-<tr>
-  <td><a href="#zrzut-plan-dnia-ciemny"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="120" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a></td>
-  <td><a href="#zrzut-plan-tygodnia"><img src="assets/readme/demo/plan-tygodnia.jpg" width="120" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a></td>
-  <td><a href="#zrzut-plan-dnia-sakura"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="120" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a></td>
-  <td><a href="#zrzut-plan-dnia-zielony"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="120" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a></td>
-  <td><a href="#zrzut-kalendarz-miesieczny"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="120" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a></td>
-  <td><a href="#zrzut-ustawienia-wygladu"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="120" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a></td>
-</tr>
+<tr><td nowrap>
+  <a href="#user-content-zrzut-plan-dnia-ciemny" title="Plan dnia · ciemny motyw"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="128" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a>&nbsp;
+  <a href="#user-content-zrzut-plan-tygodnia" title="Plan tygodnia"><img src="assets/readme/demo/plan-tygodnia.jpg" width="128" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a>&nbsp;
+  <a href="#user-content-zrzut-plan-dnia-sakura" title="Plan dnia · Sakura"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="128" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a>&nbsp;
+  <a href="#user-content-zrzut-plan-dnia-zielony" title="Plan dnia · zielony motyw"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="128" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a>&nbsp;
+  <a href="#user-content-zrzut-kalendarz-miesieczny" title="Kalendarz miesięczny"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="128" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a>&nbsp;
+  <a href="#user-content-zrzut-ustawienia-wygladu" title="Ustawienia wyglądu"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="128" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a>
+</td></tr>
 </table>
 
 <details>
-<summary>Powiększ zrzuty</summary>
+<summary>Otwórz galerię</summary>
 
-<p><a name="zrzut-plan-dnia-ciemny"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="420" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a></p>
-<p><a name="zrzut-plan-tygodnia"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/plan-tygodnia.jpg" width="420" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a></p>
-<p><a name="zrzut-plan-dnia-sakura"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="420" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a></p>
-<p><a name="zrzut-plan-dnia-zielony"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="420" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a></p>
-<p><a name="zrzut-kalendarz-miesieczny"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="420" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a></p>
-<p><a name="zrzut-ustawienia-wygladu"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="420" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a></p>
+<details name="podglad-demo">
+<summary>Plan dnia · ciemny motyw</summary>
+
+<p id="zrzut-plan-dnia-ciemny" align="center"><a href="#user-content-zrzut-ustawienia-wygladu">← Poprzedni</a> · 1 z 6 · <a href="#user-content-zrzut-plan-tygodnia">Następny →</a></p>
+
+<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="460" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a></p>
+
+</details>
+
+<details name="podglad-demo">
+<summary>Plan tygodnia</summary>
+
+<p id="zrzut-plan-tygodnia" align="center"><a href="#user-content-zrzut-plan-dnia-ciemny">← Poprzedni</a> · 2 z 6 · <a href="#user-content-zrzut-plan-dnia-sakura">Następny →</a></p>
+
+<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/plan-tygodnia.jpg" width="460" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a></p>
+
+</details>
+
+<details name="podglad-demo">
+<summary>Plan dnia · Sakura</summary>
+
+<p id="zrzut-plan-dnia-sakura" align="center"><a href="#user-content-zrzut-plan-tygodnia">← Poprzedni</a> · 3 z 6 · <a href="#user-content-zrzut-plan-dnia-zielony">Następny →</a></p>
+
+<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="460" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a></p>
+
+</details>
+
+<details name="podglad-demo">
+<summary>Plan dnia · zielony motyw</summary>
+
+<p id="zrzut-plan-dnia-zielony" align="center"><a href="#user-content-zrzut-plan-dnia-sakura">← Poprzedni</a> · 4 z 6 · <a href="#user-content-zrzut-kalendarz-miesieczny">Następny →</a></p>
+
+<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="460" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a></p>
+
+</details>
+
+<details name="podglad-demo">
+<summary>Kalendarz miesięczny</summary>
+
+<p id="zrzut-kalendarz-miesieczny" align="center"><a href="#user-content-zrzut-plan-dnia-zielony">← Poprzedni</a> · 5 z 6 · <a href="#user-content-zrzut-ustawienia-wygladu">Następny →</a></p>
+
+<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="460" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a></p>
+
+</details>
+
+<details name="podglad-demo">
+<summary>Ustawienia wyglądu</summary>
+
+<p id="zrzut-ustawienia-wygladu" align="center"><a href="#user-content-zrzut-kalendarz-miesieczny">← Poprzedni</a> · 6 z 6 · <a href="#user-content-zrzut-plan-dnia-ciemny">Następny →</a></p>
+
+<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="460" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a></p>
+
+</details>
 
 </details>
 
