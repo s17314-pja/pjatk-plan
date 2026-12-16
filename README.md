@@ -6,78 +6,18 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
 ## Podgląd aplikacji
 
-Stuknij miniaturę, aby powiększyć zrzut. Na wąskim ekranie pasek miniatur możesz przesunąć w bok.
+Zrzuty z wersji demo na iPhone’a. Przesuń galerię w bok, aby zobaczyć kolejne widoki.
 
-<a id="miniatury-demo"></a>
 <table role="presentation">
 <tr><td nowrap>
-  <a href="#user-content-zrzut-plan-dnia-ciemny" title="Plan dnia · ciemny motyw"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="128" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a>&nbsp;
-  <a href="#user-content-zrzut-plan-tygodnia" title="Plan tygodnia"><img src="assets/readme/demo/plan-tygodnia.jpg" width="128" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a>&nbsp;
-  <a href="#user-content-zrzut-plan-dnia-sakura" title="Plan dnia · Sakura"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="128" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a>&nbsp;
-  <a href="#user-content-zrzut-plan-dnia-zielony" title="Plan dnia · zielony motyw"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="128" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a>&nbsp;
-  <a href="#user-content-zrzut-kalendarz-miesieczny" title="Kalendarz miesięczny"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="128" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a>&nbsp;
-  <a href="#user-content-zrzut-ustawienia-wygladu" title="Ustawienia wyglądu"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="128" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a>
+  <picture><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="228" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/plan-tygodnia.jpg" width="228" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="228" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="228" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="228" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="228" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></picture>
 </td></tr>
 </table>
-
-<details>
-<summary>Otwórz galerię</summary>
-
-<details name="podglad-demo">
-<summary>Plan dnia · ciemny motyw</summary>
-
-<p id="zrzut-plan-dnia-ciemny" align="center"><a href="#user-content-zrzut-ustawienia-wygladu">← Poprzedni</a> · 1 z 6 · <a href="#user-content-zrzut-plan-tygodnia">Następny →</a></p>
-
-<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="460" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a></p>
-
-</details>
-
-<details name="podglad-demo">
-<summary>Plan tygodnia</summary>
-
-<p id="zrzut-plan-tygodnia" align="center"><a href="#user-content-zrzut-plan-dnia-ciemny">← Poprzedni</a> · 2 z 6 · <a href="#user-content-zrzut-plan-dnia-sakura">Następny →</a></p>
-
-<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/plan-tygodnia.jpg" width="460" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a></p>
-
-</details>
-
-<details name="podglad-demo">
-<summary>Plan dnia · Sakura</summary>
-
-<p id="zrzut-plan-dnia-sakura" align="center"><a href="#user-content-zrzut-plan-tygodnia">← Poprzedni</a> · 3 z 6 · <a href="#user-content-zrzut-plan-dnia-zielony">Następny →</a></p>
-
-<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="460" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a></p>
-
-</details>
-
-<details name="podglad-demo">
-<summary>Plan dnia · zielony motyw</summary>
-
-<p id="zrzut-plan-dnia-zielony" align="center"><a href="#user-content-zrzut-plan-dnia-sakura">← Poprzedni</a> · 4 z 6 · <a href="#user-content-zrzut-kalendarz-miesieczny">Następny →</a></p>
-
-<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="460" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a></p>
-
-</details>
-
-<details name="podglad-demo">
-<summary>Kalendarz miesięczny</summary>
-
-<p id="zrzut-kalendarz-miesieczny" align="center"><a href="#user-content-zrzut-plan-dnia-zielony">← Poprzedni</a> · 5 z 6 · <a href="#user-content-zrzut-ustawienia-wygladu">Następny →</a></p>
-
-<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="460" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a></p>
-
-</details>
-
-<details name="podglad-demo">
-<summary>Ustawienia wyglądu</summary>
-
-<p id="zrzut-ustawienia-wygladu" align="center"><a href="#user-content-zrzut-kalendarz-miesieczny">← Poprzedni</a> · 6 z 6 · <a href="#user-content-zrzut-plan-dnia-ciemny">Następny →</a></p>
-
-<p align="center"><a href="#user-content-miniatury-demo" title="Wróć do miniatur"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="460" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a></p>
-
-</details>
-
-</details>
 
 ## Pobieranie
 
@@ -91,7 +31,7 @@ Stuknij miniaturę, aby powiększyć zrzut. Na wąskim ekranie pasek miniatur mo
 
 ## Dlaczego to powstało
 
-Między zajęciami chciałem móc szybko sprawdzić plan na telefonie. Najpierw zrobiłem tę aplikację dla siebie, a potem postanowiłem udostępnić ją innym studentom.
+Jak wygląda plan szanownej Akademii (coś tam komputerowej) każdy student wie, natomiast nie każdy student to akceptuje. Zwłaszcza w dobie dobrodziejstw technologicznych pozwalających na stworzenie prostej aplikacji na dwóch wykładach i kilku wieczorach (dosłownie). Zrobiłem tę aplikację dla siebie, a skoro już to się stało, to pomyślałem, że takich hejterów jak ja jest więcej. A jeżeli jest ich więcej, to może też chcieliby sprawdzać plan zajęć w aplikacji nieco bardziej przystosowanej do dzisiejszego świata.
 
 ## Dlaczego aplikacji nie ma w oficjalnych sklepach?
 
