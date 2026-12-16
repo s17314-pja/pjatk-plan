@@ -24,6 +24,12 @@ Plan działa w aplikacji **Scriptable**.
 
 Jeśli import pliku się nie uda, skorzystaj z [opcji awaryjnej](#awaryjne-wklejenie-kodu).
 
+**Pasek Scriptable nad planem**
+
+Po otwarciu planu zobaczysz u góry przyciski **X** i **Udostępnij**. Ten pasek wyświetla Scriptable, więc PJATK nie może zmienić ani ukryć tych przycisków.
+
+<img src="../assets/readme/iphone/scriptable-pasek.jpg" width="260" alt="Plan PJATK w trybie demo. Na pasku Scriptable widać X po lewej i ikonę Udostępnij po prawej.">
+
 ### Dodanie skrótu na ekranie głównym
 
 Po instalacji możesz opcjonalnie dodać ikonę PJATK obok innych aplikacji.
