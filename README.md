@@ -11,7 +11,7 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 | Android | iPhone |
 | :--- | :--- |
 | **[Pobierz APK][download-android]** | **[Pobierz PJATK.scriptable][download-iphone]** |
-| 1.0.0-rc.2 · Android 8 lub nowszy | 1.0.0-rc.2 · wymaga Scriptable |
+| 1.0.0-rc.3 · Android 8 lub nowszy | 1.0.0-rc.2 · wymaga Scriptable |
 | [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
 
 ## Dlaczego to powstało
@@ -79,5 +79,5 @@ Szczegóły luki bezpieczeństwa przekaż autorowi prywatnie. W zgłoszeniu pomi
 
 Autor **SB · s17314**
 
-[download-android]: https://github.com/s17314-pja/pjatk-android/releases/download/v1.0.0-rc.2/pjatk-android-1.0.0-rc.2.apk
+[download-android]: https://github.com/s17314-pja/pjatk-android/releases/download/v1.0.0-rc.3/pjatk-android-1.0.0-rc.3.apk
 [download-iphone]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK.scriptable
