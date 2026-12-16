@@ -48,7 +48,7 @@ To darmowy, nieoficjalny projekt studencki. Publikowanie w Google Play wiąże s
 
 Podczas logowania obie wersje wysyłają login i hasło przez HTTPS bezpośrednio do portalu `planzajec.pjwstk.edu.pl` (czyli robią dokładnie to samo, co przeglądarka internetowa przy logowaniu do `https://planzajec.pjwstk.edu.pl/Logowanie.aspx`). Połączenie nie przechodzi przez _**żaden**_ serwer zewnętrzny. Dane studenta nie są nigdzie wysyłane. Zapis hasła jest domyślnie zaznaczony i umożliwia ponowne logowanie po wygaśnięciu sesji. Możesz go wyłączyć w formularzu. Zapisane hasło przechowywane jest tylko i wyłącznie lokalnie na urządzeniu.
 
-1. **Android** przechowuje login i opcjonalnie hasło w zaszyfrowanym pliku. Klucz trzyma w Android Keystore.
+1. **Android** przechowuje plan, login i opcjonalnie hasło w zaszyfrowanym pliku. Klucz trzyma w Android Keystore.
 2. **iPhone** przechowuje login i opcjonalnie hasło w Keychain Scriptable. Zapisany plan zajęć studenckich trzyma w lokalnych plikach, bez dodatkowego szyfrowania.
 
 Wylogowanie usuwa zapisane konto i plan.
