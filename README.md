@@ -1,6 +1,6 @@
 # <img src="assets/readme/pjatk-inline.png" width="36" height="36" alt=""> PJATK — Twój plan zajęć
 
-Co masz dzisiaj, o której i w jakiej sali. A do przerwy odliczymy za Ciebie.
+Co masz dzisiaj, o której i w jakiej sali. A ile jeszcze do przerwy policzymy za Ciebie.
 
 Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
@@ -10,14 +10,26 @@ Widoki demo w wersji na iPhone’a. Na wąskim ekranie przesuń galerię w bok.
 
 <table role="presentation">
 <tr>
-  <td><a href="assets/readme/demo/plan-dnia-ciemny.jpg"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="120" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a></td>
-  <td><a href="assets/readme/demo/plan-tygodnia.jpg"><img src="assets/readme/demo/plan-tygodnia.jpg" width="120" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a></td>
-  <td><a href="assets/readme/demo/plan-dnia-sakura.jpg"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="120" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a></td>
-  <td><a href="assets/readme/demo/plan-dnia-zielony.jpg"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="120" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a></td>
-  <td><a href="assets/readme/demo/kalendarz-miesieczny.jpg"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="120" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a></td>
-  <td><a href="assets/readme/demo/ustawienia-wygladu.jpg"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="120" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a></td>
+  <td><a href="#zrzut-plan-dnia-ciemny"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="120" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a></td>
+  <td><a href="#zrzut-plan-tygodnia"><img src="assets/readme/demo/plan-tygodnia.jpg" width="120" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a></td>
+  <td><a href="#zrzut-plan-dnia-sakura"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="120" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a></td>
+  <td><a href="#zrzut-plan-dnia-zielony"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="120" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a></td>
+  <td><a href="#zrzut-kalendarz-miesieczny"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="120" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a></td>
+  <td><a href="#zrzut-ustawienia-wygladu"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="120" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a></td>
 </tr>
 </table>
+
+<details>
+<summary>Powiększ zrzuty</summary>
+
+<p><a name="zrzut-plan-dnia-ciemny"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="420" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a></p>
+<p><a name="zrzut-plan-tygodnia"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/plan-tygodnia.jpg" width="420" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a></p>
+<p><a name="zrzut-plan-dnia-sakura"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="420" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a></p>
+<p><a name="zrzut-plan-dnia-zielony"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="420" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a></p>
+<p><a name="zrzut-kalendarz-miesieczny"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="420" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a></p>
+<p><a name="zrzut-ustawienia-wygladu"></a><a href="#podgl%C4%85d-aplikacji"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="420" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a></p>
+
+</details>
 
 ## Pobieranie
 
@@ -31,7 +43,7 @@ Widoki demo w wersji na iPhone’a. Na wąskim ekranie przesuń galerię w bok.
 
 ## Dlaczego to powstało
 
-Chciałem szybko sprawdzić plan na telefonie, więc zrobiłem własny. Możesz zajrzeć do planu dnia lub całego tygodnia, sprawdzić salę, zobaczyć, ile zostało do przerwy, i zmienić wygląd.
+Między zajęciami chciałem móc szybko sprawdzić plan na telefonie. Najpierw zrobiłem tę aplikację dla siebie, a potem postanowiłem udostępnić ją innym studentom.
 
 ## Dlaczego aplikacji nie ma w oficjalnych sklepach?
 
@@ -59,13 +71,6 @@ Na ekranie powitalnym wybierz **Zobacz wersję demo**. Zobaczysz przykładowy pl
 </details>
 
 <details>
-<summary>Jak zalogować się po raz pierwszy?</summary>
-
-Otwórz PJATK i wpisz dane do portalu planu w formularzu powitalnym. Jeśli logowanie się nie udaje, sprawdź te same dane na stronie planu zajęć PJATK.
-
-</details>
-
-<details>
 <summary>Czy mój plan działa bez internetu?</summary>
 
 Tak, po pierwszym udanym pobraniu zobaczysz ostatnio zapisany plan. Żeby pobrać zmiany z uczelni, użyj odświeżania w nagłówku planu po powrocie do internetu.
@@ -73,7 +78,7 @@ Tak, po pierwszym udanym pobraniu zobaczysz ostatnio zapisany plan. Żeby pobra�
 </details>
 
 <details>
-<summary>Gdzie znajdę aktualizację?</summary>
+<summary>Gdzie znajdę najnowszą wersję aplikacji?</summary>
 
 Wróć do [sekcji Pobieranie](#pobieranie), porównaj numer wersji i pobierz plik dla swojego telefonu. Zainstaluj go zgodnie z instrukcją aktualizacji dla [Androida](android/README.md#aktualizacja) lub [iPhone’a](scriptable/README.md#aktualizacja).
 
