@@ -46,9 +46,12 @@ Po instalacji możesz opcjonalnie dodać ikonę PJATK obok innych aplikacji.
    <img src="../assets/readme/iphone/skroty-wybierz-url.jpg" width="260" alt="Wyszukiwanie czynności w aplikacji Skróty. Zaznaczono wynik URL.">
    <img src="../assets/readme/iphone/skroty-otworz-adres.jpg" width="260" alt="Edytor Skrótów z adresem scriptable:///run/PJATK oraz podłączoną czynnością Otwórz URL.">
 
-4. **[Pobierz ikonę PJATK (PNG)][shortcut-icon]**. Stuknij strzałkę przy nazwie skrótu u góry i wybierz **Do ekranu głównego**. W podglądzie wybierz **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`.
+4. Stuknij strzałkę przy nazwie skrótu u góry i wybierz **Do ekranu głównego**.
 
    <img src="../assets/readme/iphone/skroty-do-ekranu-glownego.jpg" width="260" alt="Menu pod nazwą skrótu. Zaznaczono Do ekranu głównego.">
+
+   **Opcjonalnie.** Jeśli chcesz ustawić ikonę PJATK, wybierz [Pobierz ikonę PJATK (PNG)][shortcut-icon]. W podglądzie skrótu stuknij **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`. Jeśli wybierasz domyślną ikonę, przejdź do kroku 5.
+
    <img src="../assets/readme/iphone/skroty-wybierz-ikone.jpg" width="260" alt="Podgląd ikony ekranu głównego w trybie Obrazek. Zaznaczono Wybierz plik.">
 
 5. Wpisz nazwę **PJATK Plan** i stuknij **Dodaj**. Na ekranie głównym stuknij nową ikonę, żeby otworzyć plan.
