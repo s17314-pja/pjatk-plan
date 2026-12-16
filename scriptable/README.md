@@ -28,13 +28,11 @@ Jeśli import pliku się nie uda, skorzystaj z [opcji awaryjnej](#awaryjne-wklej
 
 Po otwarciu planu zobaczysz u góry przyciski **X** i **Udostępnij**. Ten pasek wyświetla Scriptable, więc PJATK nie może zmienić ani ukryć tych przycisków.
 
-<img src="../assets/readme/iphone/scriptable-pasek.jpg" width="260" alt="Plan PJATK w trybie demo. Na pasku Scriptable widać X po lewej i ikonę Udostępnij po prawej.">
+<img src="../assets/readme/iphone/scriptable-pasek.jpg" width="260" alt="Plan PJATK w trybie demo. Niebieska ramka obejmuje pasek Scriptable z X po lewej i ikoną Udostępnij po prawej.">
 
 ### Dodanie skrótu na ekranie głównym
 
 Po instalacji możesz opcjonalnie dodać ikonę PJATK obok innych aplikacji.
-
-**[Pobierz ikonę PJATK (PNG)][shortcut-icon]**
 
 1. W aplikacji **Skróty** stuknij **+**, wyszukaj i dodaj czynność **URL**.
 2. Wklej poniższy adres. Po `scriptable:` są dokładnie **trzy ukośniki**.
@@ -48,7 +46,7 @@ Po instalacji możesz opcjonalnie dodać ikonę PJATK obok innych aplikacji.
    <img src="../assets/readme/iphone/skroty-wybierz-url.jpg" width="260" alt="Wyszukiwanie czynności w aplikacji Skróty. Zaznaczono wynik URL.">
    <img src="../assets/readme/iphone/skroty-otworz-adres.jpg" width="260" alt="Edytor Skrótów z adresem scriptable:///run/PJATK oraz podłączoną czynnością Otwórz URL.">
 
-4. Stuknij strzałkę przy nazwie skrótu u góry i wybierz **Do ekranu głównego**. W podglądzie wybierz **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`.
+4. **[Pobierz ikonę PJATK (PNG)][shortcut-icon]**. Stuknij strzałkę przy nazwie skrótu u góry i wybierz **Do ekranu głównego**. W podglądzie wybierz **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`.
 
    <img src="../assets/readme/iphone/skroty-do-ekranu-glownego.jpg" width="260" alt="Menu pod nazwą skrótu. Zaznaczono Do ekranu głównego.">
    <img src="../assets/readme/iphone/skroty-wybierz-ikone.jpg" width="260" alt="Podgląd ikony ekranu głównego w trybie Obrazek. Zaznaczono Wybierz plik.">
