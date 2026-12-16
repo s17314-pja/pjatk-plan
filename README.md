@@ -6,12 +6,12 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
 ## Pobieranie
 
-**Podgląd prywatny.** Pobranie wymaga zalogowania na GitHubie i dostępu do repozytorium danej platformy.
+**Podgląd prywatny.** Pobranie wymaga zalogowania na GitHubie. Do APK potrzebujesz też dostępu do prywatnego repozytorium Androida.
 
 | Android | iPhone |
 | :--- | :--- |
 | **[Pobierz APK][download-android]** | **[Pobierz PJATK.scriptable][download-iphone]** |
-| 0.13.4 beta · Android 8 lub nowszy | 3.19.10 · wymaga Scriptable |
+| 0.13.4 beta · Android 8 lub nowszy | 1.0.0-rc.2 · wymaga Scriptable |
 | [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
 
 ## Dlaczego to powstało
@@ -80,4 +80,4 @@ Szczegóły luki bezpieczeństwa przekaż autorowi prywatnie. W zgłoszeniu pomi
 Autor **SB · s17314**
 
 [download-android]: https://github.com/s17314-pja/pjatk-android/releases/download/v0.13.4-beta/pjatk-android-0.13.4-beta.apk
-[download-iphone]: https://github.com/s17314-pja/scriptable-scripts/blob/main/pjatk/PJATK.scriptable
+[download-iphone]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK.scriptable

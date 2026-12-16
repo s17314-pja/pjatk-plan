@@ -5,7 +5,7 @@ Plan działa w aplikacji **Scriptable**.
 ## Instalacja
 
 1. Zainstaluj **Scriptable** z App Store i otwórz aplikację po raz pierwszy.
-2. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz PJATK.scriptable**. Na stronie pliku w GitHubie stuknij **Download raw file** (ikonę pobierania).
+2. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz PJATK.scriptable**. Jeśli Safari poprosi o potwierdzenie, stuknij **Pobierz**.
 3. W aplikacji **Pliki** znajdź pobrany `PJATK.scriptable`. Przytrzymaj plik, stuknij **Udostępnij**, wybierz **Scriptable** i potwierdź import. Jeśli Scriptable nie widać w menu udostępniania, sprawdź listę aplikacji pod **Więcej**.
 4. W Scriptable stuknij **PJATK** na liście skryptów. Zaloguj się danymi do portalu planu uczelni lub wybierz **Zobacz wersję demo**.
 
@@ -30,4 +30,4 @@ Po instalacji możesz dodać ikonę PJATK obok innych aplikacji.
 2. Dodaj czynność **Otwórz adresy URL**. Nazwij skrót **PJATK**.
 3. W menu skrótu wybierz **Dodaj do ekranu początkowego**. Jeśli chcesz użyć [ikony PJATK](../assets/readme/pjatk-inline.png), zapisz ją w Plikach i wybierz ją po stuknięciu ikony podglądu. Stuknij **Dodaj**.
 
-[script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/pjatk-v3.19.10/pjatk/PJATK.js
+[script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/pjatk-v1.0.0-rc.2/pjatk/PJATK.js
