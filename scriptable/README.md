@@ -2,14 +2,56 @@
 
 Plan działa w aplikacji **Scriptable**.
 
-## Instalacja
+## Dodanie do Scriptable
 
-1. Zainstaluj **Scriptable** z App Store i otwórz aplikację po raz pierwszy.
-2. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz PJATK.scriptable**. Jeśli Safari poprosi o potwierdzenie, stuknij **Pobierz**.
-3. W aplikacji **Pliki** znajdź pobrany `PJATK.scriptable`. Przytrzymaj plik, stuknij **Udostępnij**, wybierz **Scriptable** i potwierdź import. Jeśli Scriptable nie widać w menu udostępniania, sprawdź listę aplikacji pod **Więcej**.
-4. W Scriptable stuknij **PJATK** na liście skryptów. Zaloguj się danymi do portalu planu uczelni lub wybierz **Zobacz wersję demo**.
+1. Zainstaluj **Scriptable** z App Store i otwórz aplikację.
+2. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz PJATK.scriptable**. Jeśli przeglądarka poprosi o potwierdzenie, stuknij **Pobierz**.
+3. Otwórz pobrany plik jedną z dwóch ścieżek.
+
+   1. **Z aplikacji Pliki.** W **Ostatnich** lub **Pobranych** znajdź `PJATK.scriptable`. Przytrzymaj plik, stuknij **Udostępnij** i wybierz **Scriptable**.
+   2. **Z przeglądarki.** Otwórz listę pobrań w przeglądarce, w której pobrałeś plik. Odszukaj `PJATK.scriptable`, otwórz jego menu udostępniania i stuknij **Scriptable**.
+
+   Jeśli **Scriptable** nie ma w rzędzie aplikacji, przewiń go i sprawdź opcję **Więcej**.
+
+   <img src="../assets/readme/iphone/pliki-udostepnij.jpg" width="260" alt="Menu pliku w aplikacji Pliki. Zaznaczono Udostępnij w górnym rzędzie.">
+   <img src="../assets/readme/iphone/przegladarka-scriptable.jpg" width="260" alt="Menu udostępniania pobranego pliku PJATK. Zaznaczono Scriptable w rzędzie aplikacji.">
+
+4. Stuknij **Add to My Scripts**. Jeśli po imporcie otworzy się edytor, zamknij go przyciskiem **×**, żeby wrócić do listy skryptów.
+
+   <img src="../assets/readme/iphone/scriptable-dodaj-skrypt.jpg" width="260" alt="Podgląd importu skryptu PJATK. Na dole zaznaczono przycisk Add to My Scripts.">
+
+5. Na liście skryptów w **Scriptable** stuknij **PJATK**. Na ekranie powitalnym możesz zalogować się danymi do portalu planu uczelni albo wybrać **Zobacz wersję demo**.
 
 Jeśli import pliku się nie uda, skorzystaj z [opcji awaryjnej](#awaryjne-wklejenie-kodu).
+
+### Dodanie skrótu na ekranie głównym
+
+Po instalacji możesz opcjonalnie dodać ikonę PJATK obok innych aplikacji.
+
+**[Pobierz ikonę PJATK (PNG)][shortcut-icon]**
+
+1. W aplikacji **Skróty** stuknij **+**, wyszukaj i dodaj czynność **URL**.
+2. Wklej poniższy adres. Po `scriptable:` są dokładnie **trzy ukośniki**.
+
+   ```text
+   scriptable:///run/PJATK
+   ```
+
+3. Pod spodem dodaj systemową czynność **Otwórz adresy URL** z niebieską strzałką. Użyje adresu z pierwszej czynności.
+
+   <img src="../assets/readme/iphone/skroty-wybierz-url.jpg" width="260" alt="Wyszukiwanie czynności w aplikacji Skróty. Zaznaczono wynik URL.">
+   <img src="../assets/readme/iphone/skroty-otworz-adres.jpg" width="260" alt="Edytor Skrótów z adresem scriptable:///run/PJATK oraz podłączoną czynnością Otwórz URL.">
+
+4. Stuknij strzałkę przy nazwie skrótu u góry i wybierz **Do ekranu głównego**. W podglądzie wybierz **Obrazek → Wybierz plik** i wskaż pobrany `PJATK-icon.png`.
+
+   <img src="../assets/readme/iphone/skroty-do-ekranu-glownego.jpg" width="260" alt="Menu pod nazwą skrótu. Zaznaczono Do ekranu głównego.">
+   <img src="../assets/readme/iphone/skroty-wybierz-ikone.jpg" width="260" alt="Podgląd ikony ekranu głównego w trybie Obrazek. Zaznaczono Wybierz plik.">
+
+5. Wpisz nazwę **PJATK Plan** i stuknij **Dodaj**. Na ekranie głównym stuknij nową ikonę, żeby otworzyć plan.
+
+   <img src="../assets/readme/iphone/gotowa-ikona.jpg" width="260" alt="Ekran główny iPhone’a z zaznaczoną ikoną czerwonego kalendarza podpisaną PJATK Plan.">
+
+Jeśli pojawi się komunikat **Cannot Open URL**, sprawdź trzy ukośniki po `scriptable:` i nazwę **PJATK** na liście skryptów.
 
 ## Aktualizacja
 
@@ -22,23 +64,5 @@ Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie
 3. **Przy aktualizacji** otwórz edytor istniejącego skryptu **PJATK**, zaznacz cały stary kod i wklej nowy. Zachowaj nazwę **PJATK**.
 4. Zamknij edytor i uruchom **PJATK** z listy skryptów.
 
-## Skrót na ekranie początkowym
-
-Po instalacji możesz dodać ikonę PJATK obok innych aplikacji.
-
-**[Pobierz ikonę PJATK (PNG)](https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK-icon.png)**
-
-1. W aplikacji **Skróty** stuknij **+** i dodaj czynność **Adres URL**.
-2. Wklej poniższy adres. Po `scriptable:` są dokładnie **trzy ukośniki**.
-
-   ```text
-   scriptable:///run?scriptName=PJATK
-   ```
-
-3. Dodaj czynność **Otwórz adresy URL**, która użyje adresu z poprzedniego kroku. Nazwij skrót **PJATK** i uruchom go przyciskiem **▶**.
-4. Gdy plan się otworzy, w menu skrótu wybierz **Dodaj do ekranu początkowego**.
-5. Stuknij ikonę w podglądzie, wybierz **Wybierz plik** i wskaż pobrany `PJATK-icon.png`. Stuknij **Dodaj**.
-
-Jeśli pojawi się komunikat **Cannot Open URL**, sprawdź liczbę ukośników po `scriptable:` i upewnij się, że skrypt na liście w Scriptable nazywa się **PJATK**.
-
 [script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/pjatk-v1.0.0-rc.2/pjatk/PJATK.js
+[shortcut-icon]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK-icon.png
