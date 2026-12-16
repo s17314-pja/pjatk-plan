@@ -26,8 +26,11 @@ Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie
 
 Po instalacji możesz dodać ikonę PJATK obok innych aplikacji.
 
+**[Pobierz ikonę PJATK (PNG)](https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK-icon.png)**
+
 1. W aplikacji **Skróty** stuknij **+**. Dodaj czynność **Adres URL** i wpisz `scriptable:///run/PJATK`.
 2. Dodaj czynność **Otwórz adresy URL**. Nazwij skrót **PJATK**.
-3. W menu skrótu wybierz **Dodaj do ekranu początkowego**. Jeśli chcesz użyć [ikony PJATK](../assets/readme/pjatk-inline.png), zapisz ją w Plikach i wybierz ją po stuknięciu ikony podglądu. Stuknij **Dodaj**.
+3. W menu skrótu wybierz **Dodaj do ekranu początkowego**.
+4. Stuknij ikonę w podglądzie, wybierz **Wybierz plik** i wskaż pobrany `PJATK-icon.png`. Stuknij **Dodaj**.
 
 [script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/pjatk-v1.0.0-rc.2/pjatk/PJATK.js
