@@ -73,5 +73,5 @@ Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie
 
 [scriptable-app]: https://apps.apple.com/pl/app/scriptable/id1405459188
 [shortcuts-app]: https://apps.apple.com/pl/app/shortcuts/id915249334
-[script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/pjatk-v1.0.0-rc.2/pjatk/PJATK.js
+[script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/a1647c39a38836da6770c83f4c684a2cfa1c247f/pjatk/PJATK.js
 [shortcut-icon]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK-icon.png

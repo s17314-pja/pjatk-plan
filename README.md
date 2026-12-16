@@ -4,6 +4,30 @@ Co masz dzisiaj, o której i w jakiej sali. A do przerwy odliczymy za Ciebie.
 
 Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
+## Podgląd aplikacji
+
+Widoki demo w wersji na iPhone’a.
+
+<p>
+  <a href="assets/readme/demo/plan-dnia-ciemny.jpg"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="156" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a>
+  <a href="assets/readme/demo/plan-tygodnia.jpg"><img src="assets/readme/demo/plan-tygodnia.jpg" width="156" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a>
+</p>
+
+<details>
+<summary>Więcej zrzutów</summary>
+
+<p>
+  <a href="assets/readme/demo/plan-dnia-sakura.jpg"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="156" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a>
+  <a href="assets/readme/demo/plan-dnia-zielony.jpg"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="156" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a>
+</p>
+
+<p>
+  <a href="assets/readme/demo/kalendarz-miesieczny.jpg"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="156" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a>
+  <a href="assets/readme/demo/ustawienia-wygladu.jpg"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="156" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a>
+</p>
+
+</details>
+
 ## Pobieranie
 
 **Podgląd prywatny.** Pobranie wymaga zalogowania na GitHubie. Do APK potrzebujesz też dostępu do prywatnego repozytorium Androida.
@@ -11,7 +35,7 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 | Android | iPhone |
 | :--- | :--- |
 | **[Pobierz APK][download-android]** | **[Pobierz PJATK.scriptable][download-iphone]** |
-| 1.0.0-rc.3 · Android 8 lub nowszy | 1.0.0-rc.2 · wymaga Scriptable |
+| 1.0.0-rc.3 · Android 8 lub nowszy | 1.0.0-rc.3 · wymaga Scriptable |
 | [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
 
 ## Dlaczego to powstało
@@ -80,4 +104,4 @@ Szczegóły luki bezpieczeństwa przekaż autorowi prywatnie. W zgłoszeniu pomi
 Autor **SB · s17314**
 
 [download-android]: https://github.com/s17314-pja/pjatk-android/releases/download/v1.0.0-rc.3/pjatk-android-1.0.0-rc.3.apk
-[download-iphone]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK.scriptable
+[download-iphone]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.3/PJATK.scriptable
