@@ -6,22 +6,18 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
 ## Podgląd aplikacji
 
-Widoki demo w wersji na iPhone’a.
+Widoki demo w wersji na iPhone’a. Na wąskim ekranie przesuń galerię w bok.
 
-<p>
-  <a href="assets/readme/demo/plan-dnia-ciemny.jpg"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="156" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a>
-  <a href="assets/readme/demo/plan-tygodnia.jpg"><img src="assets/readme/demo/plan-tygodnia.jpg" width="156" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a>
-</p>
-
-<p>
-  <a href="assets/readme/demo/plan-dnia-sakura.jpg"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="156" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a>
-  <a href="assets/readme/demo/plan-dnia-zielony.jpg"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="156" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a>
-</p>
-
-<p>
-  <a href="assets/readme/demo/kalendarz-miesieczny.jpg"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="156" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a>
-  <a href="assets/readme/demo/ustawienia-wygladu.jpg"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="156" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a>
-</p>
+<table role="presentation">
+<tr>
+  <td><a href="assets/readme/demo/plan-dnia-ciemny.jpg"><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="120" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></a></td>
+  <td><a href="assets/readme/demo/plan-tygodnia.jpg"><img src="assets/readme/demo/plan-tygodnia.jpg" width="120" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></a></td>
+  <td><a href="assets/readme/demo/plan-dnia-sakura.jpg"><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="120" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></a></td>
+  <td><a href="assets/readme/demo/plan-dnia-zielony.jpg"><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="120" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></a></td>
+  <td><a href="assets/readme/demo/kalendarz-miesieczny.jpg"><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="120" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></a></td>
+  <td><a href="assets/readme/demo/ustawienia-wygladu.jpg"><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="120" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></a></td>
+</tr>
+</table>
 
 ## Pobieranie
 
@@ -92,9 +88,9 @@ Wersja na Androida jest napisana w Kotlinie, a jej interfejs korzysta z Jetpack 
 
 ## Uwagi i zgłoszenia
 
-Masz pomysł lub widzisz błąd? Opisz, co się stało, podaj platformę i wersję aplikacji. Jeśli znasz sposób, by poprawić działanie planu, napisz, komu zmiana pomoże.
+Masz pomysł lub widzisz błąd? [Dodaj zgłoszenie na GitHubie](https://github.com/s17314-pja/pjatk-plan/issues/new). W prywatnym podglądzie potrzebujesz konta z dostępem do repozytorium. Przy błędzie podaj platformę, wersję aplikacji i kroki, po których wystąpił. Przy pomyśle opisz, co warto zmienić i komu to pomoże.
 
-Szczegóły luki bezpieczeństwa przekaż autorowi prywatnie. W zgłoszeniu pomiń hasła, pliki sesji i dane z prywatnego planu.
+Jeśli podejrzewasz lukę bezpieczeństwa, poproś w zgłoszeniu o prywatny kontakt. Szczegóły luki przekaż prywatnie. W zgłoszeniach pomiń hasła, pliki sesji i dane z prywatnego planu.
 
 Autor **SB · s17314**
 
