@@ -29,13 +29,13 @@ Zrzuty z wersji demo na iPhone’a. Przesuń galerię w bok, aby zobaczyć kolej
 
 **[Pobierz na Androida][download-android]** · [Jak zainstalować](android/README.md)
 
-Wersja **1.0.0-rc.3**. Działa na telefonach z Androidem 8 lub nowszym.
+Wersja **1.0.0-rc.4**. Działa na telefonach z Androidem 8 lub nowszym.
 
 ### iPhone
 
 **[Pobierz na iPhone’a][download-iphone]** · [Jak zainstalować](scriptable/README.md)
 
-Wersja **1.0.0-rc.3**. Wymaga aplikacji Scriptable.
+Wersja **1.0.0-rc.4**. Wymaga aplikacji Scriptable. [Pobierz sam plik JavaScript][download-js].
 
 ## Dlaczego aplikacji nie ma w oficjalnych sklepach?
 
@@ -100,5 +100,6 @@ Masz pomysł lub widzisz błąd? [Wyślij zgłoszenie](https://tally.so/r/NqV69N
 
 Autor **SB · s17314**
 
-[download-android]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.3/pjatk-android-1.0.0-rc.3.apk
-[download-iphone]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.3/PJATK.scriptable
+[download-android]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.4/pjatk-android-1.0.0-rc.4.apk
+[download-iphone]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.4/PJATK.scriptable
+[download-js]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.4/PJATK.js
