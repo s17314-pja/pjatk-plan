@@ -1,6 +1,6 @@
-# <img src="assets/readme/pjatk-inline.png" width="36" height="36" alt=""> PJATK Plan - Twój plan zajęć
+# <img src="assets/readme/pjatk-inline.png" width="36" height="36" alt=""> PJATK Plan - Twój plan zajęć studenckich
 
-Jakie masz dzisiaj zajęcia w planie, o której i w jakiej sali. A ile jeszcze zostało do przerwy policzymy za Ciebie.
+Jakie zajęcia masz dzisiaj w planie studenckim, o której i w jakiej sali. A ile jeszcze zostało do przerwy policzymy za Ciebie.
 
 Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
@@ -42,20 +42,20 @@ Wersja **1.0.0-rc.3**. Wymaga aplikacji Scriptable.
 To darmowy, nieoficjalny projekt studencki. Publikowanie w Google Play wiąże się z opłatą za konto deweloperskie. Publikowanie w App Store wymaga płatnego programu Apple dla twórców aplikacji, z opłatą co roku. Dlatego udostępniam pliki za darmo, przez GitHuba.
 
 1. **Android.** Aplikację i jej aktualizacje możesz zainstalować z pobranego pliku.
-2. **iPhone.** PJATK Plan działa w Scriptable, które jest dostępne w App Store. Osobna pozycja PJATK Plan w App Store wymagałaby przygotowania i utrzymywania samodzielnej aplikacji.
+2. **iPhone.** PJATK Plan działa w aplikacji Scriptable, która jest dostępna w App Store.
 
 ## Bezpieczeństwo, Twoje dane
 
-Podczas logowania obie wersje wysyłają login i hasło przez HTTPS bezpośrednio do portalu `planzajec.pjwstk.edu.pl` (czyli robią dokładnie to samo, co przeglądarka przy logowaniu do `https://planzajec.pjwstk.edu.pl/Logowanie.aspx`). Połączenie nie przechodzi przez _**żaden**_ serwer zewnętrzny. Dane studenta nie są nigdzie wysyłane. Zapis hasła jest domyślnie zaznaczony i umożliwia ponowne logowanie po wygaśnięciu sesji. Możesz go wyłączyć w formularzu. Zapisane hasło przechowywane jest tylko i wyłącznie lokalnie na urządzeniu.
+Podczas logowania obie wersje wysyłają login i hasło przez HTTPS bezpośrednio do portalu `planzajec.pjwstk.edu.pl` (czyli robią dokładnie to samo, co przeglądarka internetowa przy logowaniu do `https://planzajec.pjwstk.edu.pl/Logowanie.aspx`). Połączenie nie przechodzi przez _**żaden**_ serwer zewnętrzny. Dane studenta nie są nigdzie wysyłane. Zapis hasła jest domyślnie zaznaczony i umożliwia ponowne logowanie po wygaśnięciu sesji. Możesz go wyłączyć w formularzu. Zapisane hasło przechowywane jest tylko i wyłącznie lokalnie na urządzeniu.
 
 1. **Android** przechowuje login i opcjonalnie hasło w zaszyfrowanym pliku. Klucz trzyma w Android Keystore.
-2. **iPhone** przechowuje login i opcjonalnie hasło w Keychain Scriptable. Zapisany plan trzyma w lokalnych plikach, bez dodatkowego szyfrowania.
+2. **iPhone** przechowuje login i opcjonalnie hasło w Keychain Scriptable. Zapisany plan zajęć studenckich trzyma w lokalnych plikach, bez dodatkowego szyfrowania.
 
-Wylogowanie usuwa zapisane konto i plan. Do zakończenia sesji w portalu potrzebne jest połączenie z internetem. Jeśli ta część się nie powiedzie, aplikacja pokaże opcję dokończenia wylogowania.
+Wylogowanie usuwa zapisane konto i plan.
 
 Tworząc aplikacje zrobiłem wszystko, co tylko mogłem i potrafiłem, aby zapewnić bezpieczeństwo danych użytkowników.
 
-Czy te aplikacje są w 100% bezpieczne? Nie. Nic w Internecie nie jest w 100% bezpieczne, a jeżeli ktoś mówi Ci inaczej, to po prostu kłamie. Dlatego też gorąco zachęcam do szukania błędów, luk bezpieczeństwa, analizowania ruchu sieciowego aplikacji i kodu (również narzędziami AI) - a zwłaszcza zapraszam do zgłaszania, jak już coś znajdziecie. Formularz kontaktowy jest na samym dole strony.
+Czy te aplikacje są w 100% bezpieczne? Nie. Nic w Internecie nie jest w 100% bezpieczne, a jeżeli ktoś mówi Ci inaczej, to po prostu kłamie. Dlatego też gorąco zachęcam do szukania błędów, luk bezpieczeństwa, analizowania ruchu sieciowego aplikacji i kodu (również narzędziami AI) - a zwłaszcza zapraszam do zgłaszania, jeżeli coś znajdziecie. Formularz kontaktowy jest na samym dole strony.
 
 ## Pytania
 
