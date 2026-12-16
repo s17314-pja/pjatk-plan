@@ -36,4 +36,6 @@ Po instalacji możesz dodać ikonę PJATK obok innych aplikacji.
 
 Jeśli masz już skrót z czynnościami **Adres URL** i **Otwórz adresy URL**, otwórz go do edycji i zamień obie czynności na **Run Script**.
 
+Jeśli po zamknięciu planu Skróty zgłoszą błąd **Run Script**, uruchom **PJATK** bezpośrednio z listy skryptów w aplikacji **Scriptable**.
+
 [script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/pjatk-v1.0.0-rc.2/pjatk/PJATK.js
