@@ -5,7 +5,7 @@ Plan działa w aplikacji **Scriptable**.
 ## Dodanie do Scriptable
 
 1. Zainstaluj [Scriptable][scriptable-app] z App Store i otwórz aplikację.
-2. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz PJATK.scriptable**. Jeśli przeglądarka poprosi o potwierdzenie, stuknij **Pobierz**.
+2. Na [stronie pobierania](../README.md#pobieranie) wybierz **Pobierz na iPhone’a**. Jeśli przeglądarka poprosi o potwierdzenie, stuknij **Pobierz**.
 3. Otwórz pobrany plik jedną z dwóch ścieżek.
 
    1. **Z aplikacji Pliki.** W **Ostatnich** lub **Pobranych** znajdź `PJATK.scriptable`. Przytrzymaj plik, stuknij **Udostępnij** i wybierz **Scriptable**.

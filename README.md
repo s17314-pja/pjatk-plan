@@ -4,6 +4,10 @@ Co masz dzisiaj, o której i w jakiej sali. A ile jeszcze do przerwy policzymy z
 
 Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
+## Dlaczego to powstało
+
+Jak wygląda plan szanownej Akademii (coś tam komputerowej) każdy student wie, natomiast nie każdy student to akceptuje. Zwłaszcza w dobie dobrodziejstw technologicznych pozwalających na stworzenie prostej aplikacji na dwóch wykładach i kilku wieczorach (dosłownie). Zrobiłem tę aplikację dla siebie, a skoro już to się stało, to pomyślałem, że takich hejterów jak ja jest więcej. A jeżeli jest ich więcej, to może też chcieliby sprawdzać plan zajęć w aplikacji nieco bardziej przystosowanej do dzisiejszego świata.
+
 ## Podgląd aplikacji
 
 Zrzuty z wersji demo na iPhone’a. Przesuń galerię w bok, aby zobaczyć kolejne widoki.
@@ -21,23 +25,23 @@ Zrzuty z wersji demo na iPhone’a. Przesuń galerię w bok, aby zobaczyć kolej
 
 ## Pobieranie
 
-**Podgląd prywatny.** Pobranie wymaga zalogowania na GitHubie. Do APK potrzebujesz też dostępu do prywatnego repozytorium Androida.
+### Android
 
-| Android | iPhone |
-| :--- | :--- |
-| **[Pobierz APK][download-android]** | **[Pobierz PJATK.scriptable][download-iphone]** |
-| 1.0.0-rc.3 · Android 8 lub nowszy | 1.0.0-rc.3 · wymaga Scriptable |
-| [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
+**[Pobierz na Androida][download-android]** · [Jak zainstalować](android/README.md)
 
-## Dlaczego to powstało
+Wersja **1.0.0-rc.3**. Działa na telefonach z Androidem 8 lub nowszym.
 
-Jak wygląda plan szanownej Akademii (coś tam komputerowej) każdy student wie, natomiast nie każdy student to akceptuje. Zwłaszcza w dobie dobrodziejstw technologicznych pozwalających na stworzenie prostej aplikacji na dwóch wykładach i kilku wieczorach (dosłownie). Zrobiłem tę aplikację dla siebie, a skoro już to się stało, to pomyślałem, że takich hejterów jak ja jest więcej. A jeżeli jest ich więcej, to może też chcieliby sprawdzać plan zajęć w aplikacji nieco bardziej przystosowanej do dzisiejszego świata.
+### iPhone
+
+**[Pobierz na iPhone’a][download-iphone]** · [Jak zainstalować](scriptable/README.md)
+
+Wersja **1.0.0-rc.3**. Wymaga aplikacji Scriptable.
 
 ## Dlaczego aplikacji nie ma w oficjalnych sklepach?
 
-To darmowy, nieoficjalny projekt studencki. Na razie udostępniam go przez GitHuba, żeby ograniczyć koszty i czas poświęcony na publikowanie wydań w sklepach.
+To darmowy, nieoficjalny projekt studencki. Publikowanie w Google Play wiąże się z jednorazową opłatą za konto deweloperskie. Publikowanie w App Store wymaga płatnego programu Apple dla twórców aplikacji, z opłatą co roku. Dlatego na razie udostępniam pliki przez GitHuba.
 
-1. **Android.** APK można zainstalować bezpośrednio z pobranego pliku. Aktualizacje udostępniam w ten sam sposób.
+1. **Android.** Aplikację i jej aktualizacje możesz zainstalować z pobranego pliku.
 2. **iPhone.** PJATK działa w Scriptable, które jest dostępne w App Store. Osobna pozycja PJATK w App Store wymagałaby przygotowania i utrzymywania samodzielnej aplikacji.
 
 ## Twoje dane
@@ -62,6 +66,13 @@ Na ekranie powitalnym wybierz **Zobacz wersję demo**. Zobaczysz przykładowy pl
 <summary>Czy mój plan działa bez internetu?</summary>
 
 Tak, po pierwszym udanym pobraniu zobaczysz ostatnio zapisany plan. Żeby pobrać zmiany z uczelni, użyj odświeżania w nagłówku planu po powrocie do internetu.
+
+</details>
+
+<details>
+<summary>Jak często aplikacja pobiera plan?</summary>
+
+Po zalogowaniu aplikacja przy otwarciu sprawdza, czy ma już plan z dzisiaj według czasu w Polsce. Na Androidzie robi to też po powrocie do aplikacji. Jeśli planu z dziś jeszcze nie ma, próbuje go pobrać. Po udanym pobraniu korzysta z zapisu do końca dnia. Plan możesz też odświeżyć ręcznie ikoną w nagłówku.
 
 </details>
 
