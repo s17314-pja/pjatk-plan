@@ -90,7 +90,7 @@ Wróć do [sekcji Pobieranie](#pobieranie). Zainstaluj aplikację zgodnie z inst
 <details>
 <summary>W czym są napisane obie wersje?</summary>
 
-Wersja na Androida jest napisana w Kotlinie, a jej interfejs korzysta z Jetpack Compose. Na iPhonie działa JavaScript uruchamiany w Scriptable, a widok planu korzysta z HTML i CSS.
+Wersja na Androida jest napisana w Kotlinie, a jej interfejs korzysta z Jetpack Compose. Na iPhonie działa JavaScript uruchamiany w Scriptable, a widok planu korzysta z HTML i CSS. [Zobacz kod źródłowy obu wersji](source/README.md).
 
 </details>
 

@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+work/
+outputs/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.dpapi
+signing.json
+*.hprof
