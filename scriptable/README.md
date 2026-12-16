@@ -28,14 +28,17 @@ Po instalacji możesz dodać ikonę PJATK obok innych aplikacji.
 
 **[Pobierz ikonę PJATK (PNG)](https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.2/PJATK-icon.png)**
 
-1. W aplikacji **Skróty** stuknij **+**. Wyszukaj **Scriptable** i dodaj jego czynność **Run Script**.
-2. Wybierz zapisany skrypt **PJATK**. Jeśli widzisz wybór trybu, użyj **Run saved script**.
-3. Włącz **Open When Run** (w starszej wersji **Run in App**), żeby plan otworzył się w Scriptable. Nazwij skrót **PJATK** i uruchom go przyciskiem **▶**.
+1. W aplikacji **Skróty** stuknij **+** i dodaj czynność **Adres URL**.
+2. Wklej poniższy adres. Po `scriptable:` są dokładnie **trzy ukośniki**.
+
+   ```text
+   scriptable:///run?scriptName=PJATK
+   ```
+
+3. Dodaj czynność **Otwórz adresy URL**, która użyje adresu z poprzedniego kroku. Nazwij skrót **PJATK** i uruchom go przyciskiem **▶**.
 4. Gdy plan się otworzy, w menu skrótu wybierz **Dodaj do ekranu początkowego**.
 5. Stuknij ikonę w podglądzie, wybierz **Wybierz plik** i wskaż pobrany `PJATK-icon.png`. Stuknij **Dodaj**.
 
-Jeśli masz już skrót z czynnościami **Adres URL** i **Otwórz adresy URL**, otwórz go do edycji i zamień obie czynności na **Run Script**.
-
-Jeśli po zamknięciu planu Skróty zgłoszą błąd **Run Script**, uruchom **PJATK** bezpośrednio z listy skryptów w aplikacji **Scriptable**.
+Jeśli pojawi się komunikat **Cannot Open URL**, sprawdź liczbę ukośników po `scriptable:` i upewnij się, że skrypt na liście w Scriptable nazywa się **PJATK**.
 
 [script-source]: https://github.com/s17314-pja/scriptable-scripts/blob/pjatk-v1.0.0-rc.2/pjatk/PJATK.js
