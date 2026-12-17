@@ -68,7 +68,9 @@ Czy te aplikacje są w 100% bezpieczne? Nie. Nic w Internecie nie jest w 100% be
 <details>
 <summary>Czemu instalacja na iPhonie jest taka skomplikowana?</summary>
 
-PJATK Plan działa w Scriptable, więc przy pierwszym uruchomieniu trzeba przekazać pobrany plik do tej aplikacji. Brzmi jak zadanie domowe, ale to tylko **5 kroków**. [Instrukcja ze zrzutami](scriptable/README.md#dodanie-do-scriptable) pokazuje, gdzie stuknąć. Skrót na ekranie głównym możesz dodać później, jeśli chcesz. Gdy import się nie uda, skorzystaj z [opcji awaryjnej](scriptable/README.md#awaryjne-wklejenie-kodu) i [pobierz plik z kodem][download-js].
+PJATK Plan działa w aplikacji Scriptable, więc przy pierwszym uruchomieniu trzeba przekazać pobrany skrypt do tej aplikacji. Brzmi strasznie, ale to naprawdę tylko **5 kroków**. [Instrukcja ze zrzutami i filmikiem](scriptable/README.md#dodanie-do-scriptable) dokładnie pokazuje, gdzie stuknąć.
+
+Ale czemu w ogóle trzeba tak kombinować? Bo zamknięty ekosystem Apple nie pozwala na łatwe tworzenie **darmowych** aplikacji.
 
 </details>
 
