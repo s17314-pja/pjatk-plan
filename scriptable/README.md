@@ -78,13 +78,13 @@ Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie
 
 Film pokazuje pobranie pliku, dodanie skryptu do Scriptable i pierwsze uruchomienie w trybie demo (19 s).
 
-<!-- iphone-scriptable-video -->
+https://github.com/user-attachments/assets/6c823d51-878b-4ba2-92b3-01679cc6c313
 
 ## Film z dodania skrótu
 
 Film pokazuje utworzenie skrótu, wybór ikony i otwarcie planu demo z ekranu głównego (43 s).
 
-<!-- iphone-shortcut-video -->
+https://github.com/user-attachments/assets/ced641ec-cfb6-466c-ab20-156f428fed99
 
 [scriptable-app]: https://apps.apple.com/pl/app/scriptable/id1405459188
 [shortcuts-app]: https://apps.apple.com/pl/app/shortcuts/id915249334
