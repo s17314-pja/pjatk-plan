@@ -4,27 +4,11 @@ Jakie zajęcia masz dzisiaj w planie studenckim, o której i w jakiej sali. A il
 
 Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
-## Pobieranie
-
-| Android | iPhone |
-| --- | --- |
-| **[Pobierz na Androida][download-android]** | **[Pobierz na iPhone’a][download-iphone]** |
-| Android 8 lub nowszy | Wymaga aplikacji Scriptable |
-| [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
-
-Wersja **1.0.0-rc.4**.
+**[Przejdź do pobierania](#pobieranie)**
 
 ## Dlaczego to powstało
 
 Jak wygląda (wizualnie) plan zajęć studenta Szanownej Akademii (coś tam komputerowej) każdy student wie, natomiast nie każdy student to akceptuje. Zwłaszcza w dobie dobrodziejstw technologicznych, pozwalających na stworzenie prostej aplikacji w czasie dwóch wykładów i kilku wieczorów (dosłownie). Zrobiłem tę aplikację dla siebie, a skoro już to się stało, to pomyślałem, że takich hejterów jak ja jest więcej. A jeżeli jest ich więcej, to może też chcieliby sprawdzać plan zajęć w aplikacji nieco bardziej przystosowanej do dzisiejszego świata.
-
-## Co możesz zrobić w aplikacji?
-
-1. **Sprawdź dzień lub cały tydzień.** Zobacz godziny zajęć i sale. Z kalendarza miesięcznego przejdź prosto do wybranej daty.
-2. **Sprawdź, ile zostało do przerwy.** Widok dnia wyróżnia trwające i najbliższe zajęcia oraz odlicza czas do ich rozpoczęcia lub zakończenia.
-3. **Ustaw widok po swojemu.** Zmień motyw i rozmiar tekstu. Zdecyduj, czy na planie mają się pojawiać przerwy i nazwiska prowadzących.
-4. **Zajrzyj do planu bez internetu.** Aplikacja pokazuje ostatnią zapisaną wersję.
-5. **Wypróbuj demo.** Przykładowy plan możesz obejrzeć bez logowania.
 
 ## Podgląd aplikacji
 
@@ -40,6 +24,24 @@ Zrzuty z wersji demo na iPhone’a. Przesuń galerię w bok, aby zobaczyć kolej
   <picture><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="228" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></picture>
 </td></tr>
 </table>
+
+## Pobieranie
+
+| Android | iPhone |
+| --- | --- |
+| **[Pobierz na Androida][download-android]** | **[Pobierz na iPhone’a][download-iphone]** |
+| Android 8 lub nowszy | Wymaga aplikacji Scriptable |
+| [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
+
+Wersja **1.0.0-rc.4**.
+
+## Co możesz zrobić w aplikacji?
+
+1. **Sprawdź dzień lub cały tydzień.** Zobacz godziny zajęć i sale. Z kalendarza miesięcznego przejdź prosto do wybranej daty.
+2. **Sprawdź, ile zostało do przerwy.** Widok dnia wyróżnia trwające i najbliższe zajęcia oraz odlicza czas do ich rozpoczęcia lub zakończenia.
+3. **Ustaw widok po swojemu.** Zmień motyw i rozmiar tekstu. Zdecyduj, czy na planie mają się pojawiać przerwy i nazwiska prowadzących.
+4. **Zajrzyj do planu bez internetu.** Aplikacja pokazuje ostatnią zapisaną wersję.
+5. **Wypróbuj demo.** Przykładowy plan możesz obejrzeć bez logowania.
 
 ## Dlaczego aplikacji nie ma w oficjalnych sklepach?
 
