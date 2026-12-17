@@ -4,7 +4,9 @@ Potrzebujesz telefonu z Androidem 8 lub nowszym.
 
 ## Instalacja
 
-[Zobacz film z instalacji i pierwszego uruchomienia (MP4, 35 s)](../assets/readme/android/instalacja-android.mp4)
+Film pokazuje pobranie aplikacji, instalację i pierwsze uruchomienie w trybie demo (35 s).
+
+https://github.com/user-attachments/assets/438d2046-e545-4f25-b088-5c05fc61c61e
 
 1. **Pobierz aplikację.** Na [stronie pobierania][pobieranie] stuknij **Pobierz na Androida**. Jeśli przeglądarka wyświetli ostrzeżenie, upewnij się, że pobierasz plik z tej strony, a następnie stuknij **Pobierz mimo to**.
 
