@@ -4,6 +4,8 @@ Potrzebujesz telefonu z Androidem 8 lub nowszym.
 
 ## Instalacja
 
+[Zobacz film z instalacji i pierwszego uruchomienia (MP4, 35 s)](../assets/readme/android/instalacja-android.mp4)
+
 1. **Pobierz aplikację.** Na [stronie pobierania][pobieranie] stuknij **Pobierz na Androida**. Jeśli przeglądarka wyświetli ostrzeżenie, upewnij się, że pobierasz plik z tej strony, a następnie stuknij **Pobierz mimo to**.
 
    <a href="../assets/readme/android/01-potwierdz-pobranie.png"><img src="../assets/readme/android/01-potwierdz-pobranie.png" width="240" alt="Ostrzeżenie przeglądarki z zaznaczonym przyciskiem Pobierz mimo to."></a>
