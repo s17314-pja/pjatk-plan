@@ -4,9 +4,27 @@ Jakie zajęcia masz dzisiaj w planie studenckim, o której i w jakiej sali. A il
 
 Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
+## Pobieranie
+
+| Android | iPhone |
+| --- | --- |
+| **[Pobierz na Androida][download-android]** | **[Pobierz na iPhone’a][download-iphone]** |
+| Android 8 lub nowszy | Wymaga aplikacji Scriptable |
+| [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
+
+Wersja **1.0.0-rc.4**.
+
 ## Dlaczego to powstało
 
 Jak wygląda (wizualnie) plan zajęć studenta Szanownej Akademii (coś tam komputerowej) każdy student wie, natomiast nie każdy student to akceptuje. Zwłaszcza w dobie dobrodziejstw technologicznych, pozwalających na stworzenie prostej aplikacji w czasie dwóch wykładów i kilku wieczorów (dosłownie). Zrobiłem tę aplikację dla siebie, a skoro już to się stało, to pomyślałem, że takich hejterów jak ja jest więcej. A jeżeli jest ich więcej, to może też chcieliby sprawdzać plan zajęć w aplikacji nieco bardziej przystosowanej do dzisiejszego świata.
+
+## Co możesz zrobić w aplikacji?
+
+1. **Sprawdź dzień lub cały tydzień.** Zobacz godziny zajęć i sale. Z kalendarza miesięcznego przejdź prosto do wybranej daty.
+2. **Sprawdź, ile zostało do przerwy.** Widok dnia wyróżnia trwające i najbliższe zajęcia oraz odlicza czas do ich rozpoczęcia lub zakończenia.
+3. **Ustaw widok po swojemu.** Zmień motyw i rozmiar tekstu. Zdecyduj, czy na planie mają się pojawiać przerwy i nazwiska prowadzących.
+4. **Zajrzyj do planu bez internetu.** Aplikacja pokazuje ostatnią zapisaną wersję.
+5. **Wypróbuj demo.** Przykładowy plan możesz obejrzeć bez logowania.
 
 ## Podgląd aplikacji
 
@@ -22,20 +40,6 @@ Zrzuty z wersji demo na iPhone’a. Przesuń galerię w bok, aby zobaczyć kolej
   <picture><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="228" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></picture>
 </td></tr>
 </table>
-
-## Pobieranie
-
-### Android
-
-**[Pobierz na Androida][download-android]** · [Jak zainstalować](android/README.md)
-
-Wersja **1.0.0-rc.4**. Działa na telefonach z Androidem 8 lub nowszym.
-
-### iPhone
-
-**[Pobierz na iPhone’a][download-iphone]** · [Jak zainstalować](scriptable/README.md)
-
-Wersja **1.0.0-rc.4**. Wymaga aplikacji Scriptable. [Pobierz sam plik JavaScript][download-js].
 
 ## Dlaczego aplikacji nie ma w oficjalnych sklepach?
 
@@ -60,6 +64,13 @@ Czy te aplikacje są w 100% bezpieczne? Nie. Nic w Internecie nie jest w 100% be
 ## Pytania
 
 <details>
+<summary>Czemu instalacja na iPhonie jest taka skomplikowana?</summary>
+
+PJATK Plan działa w Scriptable, więc przy pierwszym uruchomieniu trzeba przekazać pobrany plik do tej aplikacji. Brzmi jak zadanie domowe, ale to tylko **5 kroków**. [Instrukcja ze zrzutami](scriptable/README.md#dodanie-do-scriptable) pokazuje, gdzie stuknąć. Skrót na ekranie głównym możesz dodać później, jeśli chcesz. Gdy import się nie uda, skorzystaj z [opcji awaryjnej](scriptable/README.md#awaryjne-wklejenie-kodu) i [pobierz plik z kodem][download-js].
+
+</details>
+
+<details>
 <summary>Czy mogę obejrzeć plan bez logowania?</summary>
 
 Na ekranie powitalnym wybierz **Zobacz wersję demo**. Zobaczysz przykładowy plan dnia i tygodnia.
@@ -76,7 +87,14 @@ Tak, jeżeli wcześniej logowałeś się i plan został pobrany, to zobaczysz os
 <details>
 <summary>Jak często aplikacja pobiera plan?</summary>
 
-Po zalogowaniu aplikacja przy otwarciu sprawdza, czy ma już plan z dzisiaj. Na Androidzie robi to też po powrocie do aplikacji. Jeśli planu z dziś jeszcze nie ma, próbuje go pobrać. Po udanym pobraniu korzysta z zapisu do końca dnia. Plan możesz też odświeżyć ręcznie ikoną w nagłówku.
+Po zalogowaniu aplikacja przy otwarciu sprawdza, czy ma już plan z dzisiaj. Na Androidzie robi to też po powrocie do aplikacji. Jeśli planu z dziś jeszcze nie ma, próbuje go pobrać. Po udanym pobraniu korzysta z zapisu do końca dnia. Ikona odświeżania w nagłówku pozwala pobrać plan ręcznie, najwcześniej 2 minuty po ostatnim udanym pobraniu.
+
+</details>
+
+<details>
+<summary>Czemu aplikacja automatycznie odświeża plan tylko raz dziennie?</summary>
+
+Plan rzadko zmienia się w ciągu dnia, więc po udanym pobraniu aplikacja korzysta z zapisanej wersji do końca dnia. To ogranicza liczbę zapytań do serwerów uczelni. Jeśli wiesz o zmianie sali albo odwołanych zajęciach, możesz odświeżyć plan ręcznie.
 
 </details>
 
