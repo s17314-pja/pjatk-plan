@@ -2,6 +2,9 @@
 
 Plan działa w aplikacji **Scriptable**.
 
+1. [Przejdź do filmu z dodania do Scriptable (19 s)](#film-z-dodania-do-scriptable)
+2. [Przejdź do filmu z dodania skrótu (43 s)](#film-z-dodania-skrótu)
+
 ## Dodanie do Scriptable
 
 1. Zainstaluj [Scriptable][scriptable-app] z App Store i otwórz aplikację.
@@ -70,6 +73,18 @@ Pobierz nowszy `PJATK.scriptable` ze [strony pobierania](../README.md#pobieranie
 2. **Przy pierwszej instalacji** w Scriptable stuknij **+**, wklej kod i nazwij skrypt **PJATK**.
 3. **Przy aktualizacji** otwórz edytor istniejącego skryptu **PJATK**, zaznacz cały stary kod i wklej nowy. Zachowaj nazwę **PJATK**.
 4. Zamknij edytor i uruchom skrypt **PJATK** z listy.
+
+## Film z dodania do Scriptable
+
+Film pokazuje pobranie pliku, dodanie skryptu do Scriptable i pierwsze uruchomienie w trybie demo (19 s).
+
+<!-- iphone-scriptable-video -->
+
+## Film z dodania skrótu
+
+Film pokazuje utworzenie skrótu, wybór ikony i otwarcie planu demo z ekranu głównego (43 s).
+
+<!-- iphone-shortcut-video -->
 
 [scriptable-app]: https://apps.apple.com/pl/app/scriptable/id1405459188
 [shortcuts-app]: https://apps.apple.com/pl/app/shortcuts/id915249334
