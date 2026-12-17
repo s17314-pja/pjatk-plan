@@ -2,11 +2,9 @@
 
 Potrzebujesz telefonu z Androidem 8 lub nowszym.
 
+[Przejdź do filmu z instalacji (35 s)](#film-z-instalacji)
+
 ## Instalacja
-
-Film pokazuje pobranie aplikacji, instalację i pierwsze uruchomienie w trybie demo (35 s).
-
-https://github.com/user-attachments/assets/438d2046-e545-4f25-b088-5c05fc61c61e
 
 1. **Pobierz aplikację.** Na [stronie pobierania][pobieranie] stuknij **Pobierz na Androida**. Jeśli przeglądarka wyświetli ostrzeżenie, upewnij się, że pobierasz plik z tej strony, a następnie stuknij **Pobierz mimo to**.
 
@@ -37,5 +35,11 @@ https://github.com/user-attachments/assets/438d2046-e545-4f25-b088-5c05fc61c61e
 1. Pobierz nowszą wersję ze [strony pobierania][pobieranie].
 2. Otwórz plik i potwierdź aktualizację. Obecną wersję zostaw zainstalowaną, żeby zachować zapisany plan i ustawienia.
 3. Jeśli instalator zgłosi konflikt, zostaw obecną wersję i przekaż autorowi treść komunikatu. Odinstalowanie usuwa lokalne dane aplikacji.
+
+## Film z instalacji
+
+Film pokazuje pobranie aplikacji, instalację i pierwsze uruchomienie w trybie demo (35 s).
+
+https://github.com/user-attachments/assets/438d2046-e545-4f25-b088-5c05fc61c61e
 
 [pobieranie]: ../README.md#pobieranie
