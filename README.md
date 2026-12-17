@@ -16,12 +16,12 @@ Zrzuty z wersji demo na iPhone’a. Przesuń galerię w bok, aby zobaczyć kolej
 
 <table role="presentation">
 <tr><td nowrap>
-  <picture><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="228" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></picture>&nbsp;
-  <picture><img src="assets/readme/demo/plan-tygodnia.jpg" width="228" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></picture>&nbsp;
-  <picture><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="228" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></picture>&nbsp;
-  <picture><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="228" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></picture>&nbsp;
-  <picture><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="228" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></picture>&nbsp;
-  <picture><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="228" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></picture>
+  <picture><img src="assets/readme/demo/plan-dnia-ciemny.jpg" width="256" alt="Plan dnia w ciemnym motywie z odliczaniem do końca przerwy."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/plan-tygodnia.jpg" width="256" alt="Plan tygodnia z godzinami zajęć i wyróżnionym bieżącym dniem."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/plan-dnia-sakura.jpg" width="256" alt="Plan dnia w motywie Sakura z wyróżnionymi trwającymi zajęciami."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/plan-dnia-zielony.jpg" width="256" alt="Plan dnia w zielonym motywie z zakończonymi i trwającymi zajęciami."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/kalendarz-miesieczny.jpg" width="256" alt="Kalendarz miesięczny z oznaczeniem dni, w których są zajęcia."></picture>&nbsp;
+  <picture><img src="assets/readme/demo/ustawienia-wygladu.jpg" width="256" alt="Ustawienia przerw, prowadzących, rozmiaru tekstu i motywu aplikacji."></picture>
 </td></tr>
 </table>
 
