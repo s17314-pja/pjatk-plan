@@ -37,11 +37,12 @@ Wersja **1.0.0-rc.4**.
 
 ## Co możesz zrobić w aplikacji?
 
-1. **Sprawdź dzień lub cały tydzień.** Zobacz godziny zajęć i sale. Z kalendarza miesięcznego przejdź prosto do wybranej daty.
-2. **Sprawdź, ile zostało do przerwy.** Widok dnia wyróżnia trwające i najbliższe zajęcia oraz odlicza czas do ich rozpoczęcia lub zakończenia.
-3. **Ustaw widok po swojemu.** Zmień motyw i rozmiar tekstu. Zdecyduj, czy na planie mają się pojawiać przerwy i nazwiska prowadzących.
-4. **Zajrzyj do planu bez internetu.** Aplikacja pokazuje ostatnią zapisaną wersję.
-5. **Wypróbuj demo.** Przykładowy plan możesz obejrzeć bez logowania.
+1. **Sprawdź dzień lub cały tydzień** Zobacz godziny zajęć i sale. Z kalendarza miesięcznego przejdź prosto do wybranej daty.
+2. **Sprawdź, ile zostało do przerwy** Widok dnia wyróżnia trwające i najbliższe zajęcia oraz odlicza czas do ich rozpoczęcia lub zakończenia.
+3. **Ustaw widok po swojemu** Zmień motyw i rozmiar tekstu. Zdecyduj, czy na planie mają się pojawiać przerwy i nazwiska prowadzących.
+4. **Zajrzyj do planu bez internetu** Aplikacja pokazuje ostatnią zapisaną wersję.
+5. **Zapamiętaj hasło** Nie musisz za każdym razem logować się od nowa, aplikacja zrobi to za Ciebie w tle.
+6. **Wypróbuj demo** Przykładowy plan możesz obejrzeć bez logowania.
 
 ## Dlaczego aplikacji nie ma w oficjalnych sklepach?
 
