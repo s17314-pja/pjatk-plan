@@ -10,7 +10,7 @@ Nieoficjalna, darmowa aplikacja studencka na Androida i iPhone’a.
 
 ## Dlaczego to powstało
 
-Jak wygląda (wizualnie) plan zajęć studenta Szanownej Akademii (coś tam komputerowej) każdy student wie, natomiast nie każdy student to akceptuje. Zwłaszcza w dobie dobrodziejstw technologicznych, pozwalających na stworzenie prostej aplikacji w czasie dwóch wykładów i kilku wieczorów (dosłownie). Zrobiłem tę aplikację dla siebie, a skoro już to się stało, to pomyślałem, że takich hejterów jak ja jest więcej. A jeżeli jest ich więcej, to może też chcieliby sprawdzać plan zajęć w aplikacji nieco bardziej przystosowanej do dzisiejszego świata.
+~~Jak wygląda (wizualnie) plan zajęć studenta Szanownej Akademii (coś tam komputerowej) każdy student wie, natomiast nie każdy student to akceptuje.~~ Edit: 18.12.26 plan przeniósł się do Gakko i już wygląda znacznie lepiej. Przekorny los ;-) Mimo to - nadal nie powala. Zwłaszcza w dobie dobrodziejstw technologicznych, pozwalających na stworzenie prostej aplikacji w czasie dwóch wykładów i kilku wieczorów (dosłownie). Zrobiłem tę aplikację dla siebie, a skoro już to się stało, to pomyślałem, że takich hejterów jak ja jest więcej. A jeżeli jest ich więcej, to może też chcieliby sprawdzać plan zajęć w aplikacji nieco bardziej przystosowanej do dzisiejszego świata.
 
 ## Podgląd aplikacji
 
