@@ -1,3 +1,5 @@
+<a name="start"></a>
+
 # <img src="assets/readme/pjatk-inline.png" width="54" height="54" alt=""> PJATK Plan - Twój plan zajęć
 
 Jakie zajęcia masz dzisiaj w planie studiów, o której i w jakiej sali. A ile jeszcze zostało do przerwy policzymy za Ciebie.
