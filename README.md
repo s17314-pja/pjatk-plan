@@ -31,7 +31,7 @@ Zrzuty z wersji demo na iPhone’a. Przesuń galerię w bok, aby zobaczyć kolej
 
 | Android | iPhone |
 | --- | --- |
-| **[Pobierz na Androida][download-android]** | **[Pobierz na iPhone’a][download-iphone]** · [Plik .js][download-js] |
+| **[Pobierz na Androida][download-android]** | **[Pobierz na iPhone’a][download-iphone]** |
 | Android 8 lub nowszy | Wymaga aplikacji Scriptable |
 | [Instrukcja na Androida](android/README.md) | [Instrukcja na iPhone’a](scriptable/README.md) |
 
@@ -127,4 +127,3 @@ Autor **SB · s17314**
 
 [download-android]: https://github.com/s17314-pja/pjatk-plan/releases/download/gakko-preview-1/pjatk-android-1.0.0-gakko.14.apk
 [download-iphone]: https://github.com/s17314-pja/pjatk-plan/releases/download/gakko-preview-1/PJATK.scriptable
-[download-js]: https://github.com/s17314-pja/pjatk-plan/releases/download/gakko-preview-1/PJATK.js
