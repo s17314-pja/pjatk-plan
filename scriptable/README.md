@@ -88,5 +88,5 @@ https://github.com/user-attachments/assets/ced641ec-cfb6-466c-ab20-156f428fed99
 
 [scriptable-app]: https://apps.apple.com/pl/app/scriptable/id1405459188
 [shortcuts-app]: https://apps.apple.com/pl/app/shortcuts/id915249334
-[script-source]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.4/PJATK.js
-[shortcut-icon]: https://github.com/s17314-pja/pjatk-plan/releases/download/scriptable-v1.0.0-rc.4/PJATK-icon.png
+[script-source]: https://github.com/s17314-pja/pjatk-plan/releases/download/gakko-preview-1/PJATK.js
+[shortcut-icon]: https://github.com/s17314-pja/pjatk-plan/releases/download/gakko-preview-1/PJATK-icon.png
